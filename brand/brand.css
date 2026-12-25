@@ -690,3 +690,37 @@ html .front.hasplate .street li.dt .no{text-align:right;line-height:1.35}
  html .front.hasplate>.street{margin-top:24px}
  html .front.hasplate .street ol{columns:1}
 }
+
+/* The jump row as a carousel */
+html .xcar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;margin:0 0 14px}
+html .xcar .xjump{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin:0;padding:5px 4px;gap:8px;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 44px,#000 calc(100% - 44px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 44px,#000 calc(100% - 44px),transparent 100%)}
+html .xcar .xjump::-webkit-scrollbar{display:none}
+html .xcar.at-start .xjump{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent 100%);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent 100%)}
+html .xcar.at-end .xjump{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 44px);mask-image:linear-gradient(90deg,transparent 0,#000 44px)}
+html .xcar.fits .xjump{-webkit-mask-image:none;mask-image:none}
+html .xcar.fits .xarrow{display:none}
+html .xcar .xjump .jlab{margin-left:14px;padding-left:16px;border-left:1px solid var(--line);line-height:30px;white-space:nowrap;color:var(--sepia)}
+html .xcar .xjump .jlab:first-child{margin-left:0;padding-left:0;border-left:0}
+html .xcar .xjump button{background:#fffefa;border-color:#b9a878;color:var(--ink)}
+html .xcar .xjump button:focus-visible,html .xarrow:focus-visible{outline:3px solid var(--blueblack);outline-offset:2px}
+html .xarrow{width:42px;height:42px;border-radius:50%;border:1px solid #b9a878;background:#fffefa;color:var(--green);font:400 26px/1 var(--head);padding:0 0 4px;cursor:pointer;box-shadow:0 2px 6px rgba(60,40,20,.14);transition:opacity .2s,background .2s}
+html .xarrow:hover:not(:disabled){background:var(--green);color:#fffefa;border-color:var(--green)}
+html .xarrow:disabled{opacity:.3;cursor:default;box-shadow:none}
+@media (prefers-reduced-motion:reduce){html .xcar .xjump{scroll-behavior:auto}}
+@media (max-width:620px){html .xarrow{width:34px;height:34px;font-size:21px} html .xcar{gap:2px}
+ html .xcar .xjump{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%)}
+ html .xcar.at-start .xjump{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 20px),transparent 100%);mask-image:linear-gradient(90deg,#000 calc(100% - 20px),transparent 100%)}
+ html .xcar.at-end .xjump{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20px);mask-image:linear-gradient(90deg,transparent 0,#000 20px)}
+ html .xcar .xjump button{padding-left:12px;padding-right:12px}}
+/* The tree stands on Meridian Street: the plate, turned north to the right, washed back behind the cards */
+html .xchart{background:linear-gradient(rgba(240,232,212,.77),rgba(240,232,212,.77)),url(art/meridian-backdrop.webp) 50% 50%/cover no-repeat,#efe7d2;border-color:#b9a878;--background-color:transparent}
+html #FamilyChart div.card-inner{background:#fffefa!important;border-color:#a8966a;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 4px 12px rgba(50,35,15,.22)}
+html #FamilyChart .card-label>div{color:#3a322b}
+html #FamilyChart .card-label>div:nth-child(3){color:#4f463c}
+html #FamilyChart .card-main div.card-inner{background:var(--green)!important}
+html #FamilyChart .card-main .card-label>div{color:#f4ecd8}
+html #FamilyChart path.link{stroke:#6f6243!important;stroke-width:1.5}
+html .xinfo{background:#fffefa;border-color:#b9a878;box-shadow:0 6px 18px rgba(50,35,15,.14)}
+html .xinfo .rel,html .xinfo .qh h4{color:#4f463c}
+html .xcar .xjump button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fffefa}

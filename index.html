@@ -192,7 +192,7 @@ button{font:inherit}
  <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
  <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
 </div>
-<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<div class="xcar" id="xcar"><button type="button" class="xarrow prev" aria-label="Earlier names" aria-controls="xjump" disabled>‹</button><nav class="xjump" id="xjump" aria-label="Jump to a person"></nav><button type="button" class="xarrow next" aria-label="More names" aria-controls="xjump">›</button></div>
 <div class="xwrap">
   <div id="FamilyChart" class="f3 xchart"></div>
   <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
@@ -556,6 +556,17 @@ function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.upda
  if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
  if(!byId[id]) return;
  const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// The jump row is a carousel: arrows page it, a finger swipes it, and the chip of the person in focus is brought into view.
+(function(){ const car=document.getElementById('xcar'), prev=car.querySelector('.prev'), next=car.querySelector('.next');
+ const sync=()=>{ const max=jump.scrollWidth-jump.clientWidth, x=jump.scrollLeft; prev.disabled=x<4; next.disabled=x>max-4;
+  car.classList.toggle('at-start',x<4); car.classList.toggle('at-end',x>max-4); car.classList.toggle('fits',max<4); };
+ const page=d=>jump.scrollBy({left:d*Math.max(200,jump.clientWidth*.7),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ prev.addEventListener('click',()=>page(-1)); next.addEventListener('click',()=>page(1));
+ jump.addEventListener('scroll',sync,{passive:true}); addEventListener('resize',sync); if(document.fonts) document.fonts.ready.then(sync); sync();
+ new MutationObserver(()=>{ const b=jump.querySelector('button[aria-pressed=true]'); if(!b) return;
+  const l=b.offsetLeft-jump.offsetLeft, r=l+b.offsetWidth; if(l<jump.scrollLeft+40||r>jump.scrollLeft+jump.clientWidth-40) jump.scrollTo({left:l-(jump.clientWidth-b.offsetWidth)/2,behavior:'smooth'});
+ }).observe(jump,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
+})();
 // Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
 (()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
  const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
