@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alig-Milner Family Heritage</title>
+<meta name="description" content="Two Indianapolis families who lived five blocks apart on North Meridian Street: the Milners at 5145 and the Aligs, from Graubünden in Switzerland, at 5650. An interactive family tree and stories told from the records, each statement marked Proven, Likely, Tradition or Weak.">
+<link rel="canonical" href="https://0xrancho.github.io/alig-milner/">
+<meta property="og:title" content="Alig-Milner Family Heritage"><meta property="og:description" content="Two houses on North Meridian Street, Indianapolis, and the families behind them: Milner and Lyne, Alig and Stalnaker."><meta property="og:type" content="website"><meta property="og:url" content="https://0xrancho.github.io/alig-milner/">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<meta name="claude:search" content="A family history archive with an interactive family tree. Click a person to see their dates, the records behind each fact with a confidence rating, and their story. Also called a genealogy site or ancestry tree.">
+<link rel="stylesheet" href="family-chart.css">
+<style>
+/* Base layout shared with the other heritage sites; this site's look is all in brand/brand.css (the Society Page). */
+:root{color-scheme:light dark;
+ --paper:light-dark(#f7f3ea,#17140f);--desk:light-dark(#ece4d3,#1f1b15);--card:light-dark(#fffdf8,#2a251d);
+ --ink:light-dark(#221c15,#eee6d7);--soft:light-dark(#5e5345,#b8ab97);--line:light-dark(#6f6455,#a39883);
+ --rule:color-mix(in srgb,var(--ink) 16%,transparent);
+ --accent:light-dark(#8f3a1a,#e59a6c);--on-accent:light-dark(#ffffff,#17140f);
+ --male:light-dark(#34536e,#8fb0cf);--female:light-dark(#8a3a4c,#d99aa8);
+ --proven:light-dark(#1f6a48,#7fcca6);--likely:light-dark(#2b5d8f,#8db8e8);--weak:light-dark(#7d5600,#e0b45c);--on-chip:light-dark(#ffffff,#17140f);
+ --drawer-w:min(560px,100vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+#page{transition:margin-right .32s ease}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05}h2{font-size:24px;margin-bottom:6px}h3{font-size:20px;margin-bottom:8px}
+a{color:var(--accent)}
+.lede{max-width:70ch;color:var(--ink);font-size:17px;line-height:1.6;margin:14px 0 0}
+header .lede:first-of-type::first-letter{font:700 3.1em/0.8 "Libre Caslon Text",Georgia,serif;float:left;margin:7px 9px 0 0;color:var(--accent)}
+.caption{color:var(--soft);font-size:14px;margin:8px 0 0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* header: two columns on wide screens; the index card fills the right half */
+.index-card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--accent);padding:16px 18px;font-size:15px;margin-top:22px}
+.index-card h2{font-size:17px;margin:0 0 8px}
+.index-card ul{list-style:none;margin:0 0 12px;padding:0}
+.index-card li{border-top:1px solid var(--rule)}
+.index-card li:first-child{border-top:0}
+.linebtn{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:8px 0;cursor:pointer;min-height:44px}
+.linebtn b{font:700 15.5px/1.3 "Libre Caslon Text",Georgia,serif;color:var(--accent)}
+.linebtn span{display:block;color:var(--soft);font-size:13.5px}
+.linebtn:hover b{text-decoration:underline}
+.index-card .note{color:var(--soft);font-size:14px;margin:10px 0 0}
+.keylist{list-style:none;margin:0;padding:0;font-size:14px}
+.keylist li{margin:6px 0;border:0}
+@media (min-width:960px){
+ header.band{display:grid;grid-template-columns:minmax(0,62ch) minmax(260px,1fr);column-gap:56px;align-items:start}
+ header.band h1{grid-column:1/-1}
+ header.band .intro{grid-column:1}
+ .index-card{grid-column:2;grid-row:2;position:sticky;top:24px}
+}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:var(--on-chip);margin-right:6px;line-height:1.4}
+.chip.Proven{background:var(--proven)}.chip.Likely{background:var(--likely)}.chip.Weak{background:var(--weak)}
+</style>
+<link rel="stylesheet" href="brand/brand.css">
+</head>
+<body>
+<div id="page">
+<div class="topbar"><nav class="sitenav" aria-label="Site"><a href="./" aria-current="page">Family tree</a><a href="stories/">Stories</a><a href="timeline.html">Timeline</a><a href="people/">Name index</a><a href="stories/st-chart.html">The chart on the wall</a></nav></div>
+<header class="hero">
+<div class="mast">
+ <p class="ears">Indianapolis · Graubünden · Danville · Atlanta</p>
+ <h1>Alig-Milner Family Heritage</h1>
+ <p class="mastrule"><span>What the records say</span><span>Every statement graded</span><span>Only people who have died are named</span></p>
+</div>
+<div class="front">
+ <div class="leadtext">
+  <h2 class="banner">Two Houses, Five Blocks Apart on North Meridian Street</h2>
+  <p class="deck">A minister’s daughter at 5145 and a Swiss stove-maker’s grandson at 5650 were married in 1952</p>
+  <p class="lede">Two families lived five blocks apart on North Meridian Street in Indianapolis. At 5145 lived the Rev. Jean Milner, who held Henry Ward Beecher’s old pulpit for thirty-nine years, and his wife Sue Lyne, a Kentucky girl named for an aunt. At 5650 lived the seven Alig children, whose grandfather George had left the Swiss Grisons in 1872 and made stoves in Indianapolis. In 1952 Mary Jean Milner married Vincent Alig.</p>
+  <p class="lede l2">This site tells what the records say about both houses and the people behind them, and marks how sure each statement is.</p>
+  <aside class="howsure" aria-labelledby="hsh"><h2 id="hsh">How sure we are</h2>
+   <ul class="keylist">
+    <li><span class="chip Proven">Proven</span> An original record that was read says it.</li>
+    <li><span class="chip Likely">Likely</span> The records point that way, or a reliable transcription says it.</li>
+    <li><span class="chip Tradition">Tradition</span> Family story, not yet confirmed.</li>
+    <li><span class="chip Weak">Weak</span> A compiled tree or an index entry; a lead, not a finding.</li>
+   </ul></aside>
+ </div>
+ <figure class="gravure"><a href="people/am-lyne-sue.html"><img src="brand/sue-1934-times.jpg" width="280" height="741" alt="Sue Lyne Milner, full length in profile, in a bustled satin wedding gown of an earlier generation; a newspaper photograph of 1934"></a>
+  <figcaption><b>Mrs. Jean S. Milner</b> in an antique wedding gown. Photo by Bretzman. <i>Indianapolis Times</i>, 1 June 1934, page 12. <a class="chip Proven" href="people/am-lyne-sue.html#evidence">Proven</a></figcaption></figure>
+ <div class="street" aria-labelledby="sth"><p class="sthead"><span id="sth">Meridian St N</span><span>north ↑</span></p>
+  <ol>
+   <li><span class="no">7700</span><div class="who"><b>Second Presbyterian Church</b><span>Opened 4 October 1959. Milner Chapel bears the pastor’s name.</span><a class="go" href="people/ml-jean-shepard-1893.html">The pastor who moved Beecher’s church →</a></div></li>
+   <li><span class="no">5650</span><div class="who"><b>Alig Clarence S (Marjory S)</b><span>v-pres-sec Home Stove Co. Seven children, the youngest Vincent.</span><a class="go" href="stories/st-graubunden.html">From Graubünden to Indianapolis →</a><a class="go" href="people/al-george-1852.html">Model stoves from the Grisons →</a><em>Polk’s directory, 1937 · <a class="chip Proven" href="people/al-clarence-1886.html#evidence">Proven</a></em></div></li>
+   <li><span class="no">5145</span><div class="who"><b>Milner Jean S Rev (Sue L)</b><span>Built 1929 for $47,500. The Milners from about 1935 to 1966.</span><a class="go" href="stories/st-two-houses.html">Two houses on Meridian Street →</a><a class="go" href="people/am-lyne-sue.html">Sue Lyne Milner →</a><em>Directories, 1936–1966 · <a class="chip Likely" href="people/ml-jean-shepard-1893.html#evidence">Likely</a></em></div></li>
+   <li><span class="no">2625</span><div class="who"><b>Marott Hotel · Carey Mary H (wid Saml C)</b><span>Her obituary calls the Milners her son and daughter by adoption.</span><a class="go" href="people/am-carey-mary-hanson.html">A son and daughter by adoption →</a></div></li>
+   <li class="dt"><span class="no">Vermont<br>&amp; Penn.</span><div class="who"><b>Old Second Presbyterian</b><span>Beecher’s congregation; the 1870 church, razed 1960.</span></div></li>
+  </ol>
+  <p class="stnote">Set in the manner of the city directory’s street guide; the wording is ours.</p>
+ </div>
+</div>
+</header>
+<section class="before" aria-labelledby="bfh"><div class="beforein">
+ <p class="kicker" id="bfh">Before Meridian Street</p>
+ <div class="origins">
+  <a class="origin swiss" href="stories/st-graubunden.html"><img src="brand/arms/alig.svg" width="200" height="244" alt="Arms of the Alig family of the Surselva: on red, a silver bird with raised wings, a silver fish in its beak, on a green triple mount">
+   <span><i>The Aligs</i><b>Graubünden, Switzerland</b><em>Alig and Casanova, of the Romansh valleys of the upper Rhine. George Alig left in 1872.</em><u>Arms of the Alig family of the Surselva</u></span></a>
+  <a class="origin" href="stories/st-kentucky.html"><img src="brand/arms/mcdowell.svg" width="200" height="244" alt=""><span><i>Sue Lyne’s people</i><b>Danville and Henderson, Kentucky</b><em>Lyne, Starling, Todd, Hopkins, Meyer, McDowell</em></span></a>
+  <a class="origin" href="stories/st-georgia.html"><img src="brand/arms/milner.svg" width="200" height="244" alt=""><span><i>Jean Milner’s people</i><b>Atlanta and Barnesville, Georgia</b><em>Milner, Whitner, Cobb</em></span></a>
+  <a class="origin" href="stories/st-virginia-descent.html"><img src="brand/arms/lewis-howell-warner.svg" width="200" height="244" alt=""><span><i>His mother’s line</i><b>Warner Hall, Virginia</b><em>Lewis, Warner, Reade</em></span></a>
+ </div>
+ <p class="artnote">The shields are drawn for this site. The Alig arms follow the blazon recorded in Graubünden. The other three are simplified from arms painted on the family’s 1941 chart, with colours shown by an engraver’s hatching. <a href="stories/st-chart.html">The chart on the wall →</a></p>
+</div></section>
+<main>
+<section class="band" id="explore" style="max-width:none;padding-top:8px">
+<span class="kicker">The family tree</span><h2>Two houses, one marriage</h2>
+<p class="lede" style="margin-bottom:12px">The tree opens on Mary Jean Milner and Vincent Alig. Click a person to centre the tree on them. Their dates and records appear in the panel, and their story and every source open from there.</p>
+<div class="xsearch" role="search">
+ <label for="xq">Find a person</label>
+ <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
+ <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
+</div>
+<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<div class="xwrap">
+  <div id="FamilyChart" class="f3 xchart"></div>
+  <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
+</div>
+<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Ctrl + scroll to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch to zoom; once zoomed in, drag to look around.</span></p>
+</section>
+</main>
+<style>
+.caption .tch{display:none}
+@media (hover:none){.caption .hov{display:none}.caption .tch{display:inline}}
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xchart{height:clamp(520px,72vh,820px);background:var(--desk);border:1px solid var(--rule);border-radius:6px;color:var(--ink);overflow:hidden;font-family:"Source Sans 3",system-ui,sans-serif;
+ --male-color:var(--male);--female-color:var(--female);--genderless-color:var(--line);--background-color:var(--desk);--text-color:var(--ink)}
+.xinfo{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
+.xinfo h3{margin:0 0 2px;font-size:21px}.xinfo .rel{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.xinfo .d{font-weight:600;margin:0 0 10px}
+.xinfo ul{margin:6px 0 0;padding-left:1.1em}.xinfo li{margin:3px 0}
+.xinfo summary{cursor:pointer;font-weight:700;min-height:32px}
+.xinfo .btnrow{margin:4px 0 12px}
+.xinfo .qh{margin-top:12px;border-top:1px solid var(--rule);padding-top:8px}
+.xinfo .qh h4{margin:4px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.xinfo .qh li{margin:7px 0}
+.xinfo .qh a.chip{text-decoration:none;cursor:pointer}
+.xinfo .qh a.chip:hover,.xinfo .qh a.chip:focus-visible{text-decoration:underline}
+.story .fn{font:700 11px/1 "Source Sans 3",system-ui,sans-serif;vertical-align:.55em;margin-left:2px;text-decoration:none;white-space:nowrap;color:var(--accent)}
+.story .fn .g{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;margin-left:2px}
+.story .fn:hover .n,.story .fn:focus-visible .n{text-decoration:underline}
+.tag{display:inline-block;font-weight:700;font-size:12px;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:2px 9px;margin:0 6px 8px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtn{font-weight:700;font-size:14.5px;border:1.5px solid var(--accent);border-radius:999px;padding:9px 16px;min-height:44px;background:var(--card);color:var(--ink);cursor:pointer}
+.pbtn:hover{background:var(--accent);color:var(--on-accent)}
+/* person cards: paper slips with ink text, a coloured top rule for sex, no avatar */
+#FamilyChart .person-icon{display:none!important}
+#FamilyChart div.card-inner{background:var(--card)!important;color:var(--ink)!important;height:124px;overflow:hidden;
+ border:1px solid var(--line);border-top:4px solid var(--line);border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.08)}
+#FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+#FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+#FamilyChart .card-label{justify-content:flex-start!important;padding:7px 10px 6px!important;width:100%}
+#FamilyChart .card-label>div{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.22;font-size:14px}
+#FamilyChart .card-label>div:first-child{font:700 15px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:2px}
+#FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:13px;margin-top:2px}
+#FamilyChart .card-main div.card-inner{box-shadow:0 0 0 2.5px var(--accent),0 2px 6px rgb(0 0 0/.15)}
+#FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--accent);outline-offset:1px}
+#FamilyChart .card:focus{outline:none}
+#FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
+#FamilyChart .card{cursor:pointer}
+#FamilyChart path.link{stroke:var(--line)!important;stroke-width:1.4}
+#FamilyChart path.link.f3-path-to-main{stroke:var(--accent)!important;stroke-width:3.5}
+/* search box: above the jump row */
+.xsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.xsearch label{font-weight:700;font-size:15px}
+.xqbox{position:relative;flex:1 1 280px;max-width:520px}
+.xqbox input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:8px;background:var(--card);color:var(--ink)}
+.xqbox input:focus{outline:3px solid var(--accent);outline-offset:1px}
+#xqres{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 20px rgb(0 0 0/.18);max-height:min(60vh,420px);overflow:auto}
+#xqres li{padding:8px 10px;border-radius:6px;cursor:pointer;line-height:1.3}
+#xqres li[aria-selected=true],#xqres li:hover{background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+#xqres li b{display:block;font-size:16px}
+#xqres li span{display:block;font-size:13.5px;color:var(--soft)}
+#xqres li.none{cursor:default;color:var(--soft)}
+/* jump row: grouped, above the canvas */
+.xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.xjump>*{flex:none}
+.xjump .jlab{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.xjump .jlab:first-child{margin-left:0}
+.xjump button{font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.xjump button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:860px){
+ .xwrap{grid-template-columns:minmax(0,1fr)}
+ .xinfo{order:-1;max-height:none}
+ .xchart{height:62vh;min-height:420px}
+ .xjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+}
+</style>
+<style>
+.evdrawer{position:fixed;top:0;right:0;height:100dvh;width:var(--drawer-w);background:var(--paper);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);
+ transform:translateX(105%);visibility:hidden;transition:transform .32s ease,visibility 0s linear .32s;z-index:50;display:flex;flex-direction:column}
+.evdrawer.open{transform:none;visibility:visible;transition:transform .32s ease}
+.evhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 20px 0;border-bottom:1px solid var(--rule)}
+.evwho{grid-column:1;margin:4px 0 2px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+.evwho b{color:var(--ink)}
+.evhead h2{grid-column:1;font-size:clamp(19px,2vw,22px);line-height:1.2;margin:0}
+.evdates{grid-column:1;margin:4px 0 0;color:var(--soft);font-size:14px}
+.evlinks{grid-column:1;margin:6px 0 0;font-size:14px;color:var(--soft)}.evlinks a{margin-right:10px}
+.sitenav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:15px;font-weight:600}.sitenav a{text-decoration:none}.sitenav a:hover{text-decoration:underline}
+.evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+.evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
+.evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
+.evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.evtabs button[hidden]{display:none}
+a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
+.evbody{overflow:auto;padding:6px 20px 40px;flex:1}
+.evsub{color:var(--soft);font-size:14px;margin:14px 0 4px}
+.ev{border-bottom:1px solid var(--rule);padding:16px 0}
+.ev h3{font-size:17px;margin:4px 0 4px;line-height:1.25}
+.ev .meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.ev p{margin:6px 0;font-size:14.5px}
+.ev blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--accent);font-style:italic;font-size:14.5px;background:var(--card)}
+.cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--soft);overflow-wrap:anywhere}
+.ev .acc{font-size:13.5px;font-weight:600}
+.lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:3px;padding:0 4px;margin-right:6px}
+.ev img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:4px;margin-top:8px;border:1px solid var(--rule);background:var(--desk)}
+.story p{font:17px/1.65 "Libre Caslon Text",Georgia,serif;margin:14px 0}
+.srcs{border-top:1px solid var(--rule);margin-top:22px;padding-top:12px}
+.srcs h3{font:700 12.5px/1.3 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+.srcs ol{margin:0;padding-left:1.4em;font-size:13.5px;color:var(--soft)}.srcs li{margin:3px 0}
+.srcs p{font-size:13.5px;color:var(--soft)}
+.evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
+.evscrim.open{opacity:1;pointer-events:auto}
+@media (min-width:1100px){
+ :root{--drawer-w:min(560px,42vw)}
+ .evscrim{display:none}
+ .evdrawer{box-shadow:-1px 0 0 var(--rule),-8px 0 24px rgb(0 0 0/.08)}
+ body.drawer-open #page{margin-right:var(--drawer-w)}
+ body.drawer-open .xwrap{grid-template-columns:minmax(0,1fr)}
+ body.drawer-open .xinfo{display:none}
+}
+@media(max-width:600px){.evhead h2{font-size:19px}.evdates{display:none}.evwho{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.evdrawer,.evscrim,#page{transition:none}}
+</style>
+<footer class="band" style="padding-top:0">
+<p class="lede" style="font-size:14px;color:var(--soft)"><b>How sure we are:</b> <span class="chip Proven">Proven</span> an original record that was read says it; <span class="chip Likely">Likely</span> the records point that way, or a reliable transcription says it; <span class="chip Tradition">Tradition</span> a family story, not yet confirmed; <span class="chip Weak">Weak</span> a compiled tree or an index entry. Open any person's <b>Evidence</b> to see the records. Only people who have died are shown.</p>
+<p class="caption"><span id="nrec"></span>Updated 24 Dec 2026.</p>
+</footer>
+</div>
+<div class="evscrim" id="evscrim"></div>
+<aside class="evdrawer" id="evdrawer" role="dialog" aria-modal="true" aria-labelledby="evtitle" aria-hidden="true" inert>
+ <div class="evhead">
+  <p class="evwho" id="evwho"></p>
+  <h2 id="evtitle">Evidence</h2>
+  <p class="evdates" id="evdates"></p>
+  <p class="evlinks" id="evlinks"></p>
+  <button class="evx" id="evx" type="button" aria-label="Close">×</button>
+  <div class="evtabs" role="tablist" aria-label="Story or evidence">
+   <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
+   <button type="button" role="tab" id="tabev" aria-controls="evbody">Evidence</button>
+  </div>
+ </div>
+ <div class="evbody" id="evbody" role="tabpanel"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
+<script>
+{
+// id, first, last, gender, dates, status, records[], parents[], spouses[], route
+const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e',F:'#0f7c8c',G:'#6b5d1a',H:'#1f6f3f',I:'#5a3e8a'};
+const people=[
+["ml-jean-shepard-1893", "Jean Shepard", "Milner", "M", "1893–1964", "Pastor of Second Presbyterian, Indianapolis, 1921–1960; led the move to North Meridian Street", ["Born 18 Nov 1893, Atlanta, Georgia: Likely", "Son of Benjamin Charles and Mary Ann (Whitner) Milner: Proven", "Georgia Tech 1911–12, Purdue 1912–13, B.S. University of Louisville; Presbyterian Theological Seminary of Kentucky 1914–17: Proven", "Married Sue Swigert Lyne, 23 Jun 1915: Proven", "Pastor at Edinburg, Indiana, 1915–18, where the brick church was built in 1916; ordained 1917: Proven", "American Red Cross service in the First World War: Proven", "Financial agent, University of the South, 1919–20; assistant pastor, First Presbyterian, Ashland, Kentucky, 1920–21: Proven", "Pastor of Second Presbyterian Church, Indianapolis, 1921–1960 (the church counts 39 years): Likely", "Author of The Sky Is Red: A Book About Revolution and Religion (1935): Proven", "President of the Presbyterian Board of National Missions from 1941: Proven", "Admitted to the Sons of the American Revolution (no. 48537) in 1929 as great-great-great-grandson of Capt. John Milner: Proven", "Led the congregation to its new church at 7700 North Meridian Street, opened 4 Oct 1959; Milner Chapel bears his name: Likely", "Family memory calls him the church's founding pastor; the church was founded in 1838 with Henry Ward Beecher as first pastor: Tradition", "Died 25 Jun 1964, Indianapolis; buried Crown Hill Cemetery, Sec. 29, Lot 63: Likely", "Member of the Baronial Order of Runnemede (Who's Who in Indiana, 1957): Proven", "First minister of Second Presbyterian to retire rather than accept another call; announced 1954 (privately) and 1958: Likely", "Lived at 5145 North Meridian Street from about 1936 until his death in 1964: Likely", "Pastor to the philanthropist Mary Hanson Carey; headed the committee that dedicated her Methodist Hospital chapel (1933) and lit her Beacon of Health with Bishop Edgar Blake (9 Nov 1933): Proven", "Member of the Methodist Hospital Board of Trustees (1940s–1960s); at the 1963 dedication of the enlarged Mary Hanson Carey Chapel: Likely"], ["ml-benjamin-charles-1860", "wh-mary-ann-1861"], ["am-lyne-sue"]],
+["am-lyne-sue", "Sue Swigert", "Lyne", "F", "1894–1966", "Kentucky-born pastor's wife who became a fixture of Indianapolis society pages", ["Born 8 Jan 1894, youngest of seven children of William Starling Lyne and Mary McDowell Meyer: Likely", "Born in Boyle County, Kentucky: Weak", "Named for her aunt Susanna (Lyne) Swigert; 'Swigert' is the aunt's married name, not a blood line: Likely", "Visited Colorado Springs for several weeks as 'Miss Sue Lyne of Lexington, Ky.', 1913: Likely", "Played one of the 'town girls' in a University of Kentucky student production (George Ade's The College Widow, inferred), March 1914: Likely", "Attended the University of Kentucky ('State') for one year: Likely", "Engagement to Jean Shephard Milner announced by her parents of Lexington, Kentucky, 9 May 1915: Likely", "Married Jean Shepard Milner at her parents' home in Lexington, June 1915 (24 June per the Kentucky Kernel, 23 June per Who's Who): Likely", "Lost her first child, Jean Jr., a day after his birth, July 1916: Weak", "Wife of the pastor of Second Presbyterian Church, Indianapolis, from 1921; lived at 5145 North Meridian Street: Proven", "Photographed by Bretzman for the Indianapolis Times women's page modelling an antique New York wedding gown, 1 June 1934: Proven", "Pictured at the Milner family reunion in Atlanta, September 1935: Likely", "Summered at the family home in Harbor Springs, Michigan: Weak", "Listed by Wurts' Magna Charta as claiming descent from Richard de Clare and King William the Conqueror (compiled descent): Weak", "Died 15 Feb 1966, Indianapolis; buried Crown Hill Cemetery: Weak", "Lived in rented homes on North Talbott Street and North Central Court, Indianapolis, 1922–1935: Likely", "Moved about 1935–36 to 5145 North Meridian Street, a brick house built in 1929 by architect-builder H. L. Simons; the 'fairy tale house' of family memory: Likely", "Described by her church in 1939 as born in Danville, Kentucky, active in the women's organizations but declining any official position in them: Likely", "Family-supplied claim (1939) that Dr. Ephraim McDowell was her great-uncle: Tradition", "Widow at 5145 North Meridian Street in 1966: Likely", "Family story that she was 'informally adopted' by a woman advertising executive, source of the family's money; records name her parents as William Starling and Mary (Meyer) Lyne: Tradition", "Remembered as a 'famous socialite'; records show a prominent pastor's wife without club offices: Tradition", "Named with her husband as 'son and daughter by adoption' of the widow Mary Hanson Carey in Mrs. Carey's 1953 obituary; Mrs. Carey's funeral was held at the Milner home: Likely", "Family story of an informal adoption by a wealthy woman named 'Mary Carey' is borne out by that obituary; that the Milner money came from her is the family's account: Tradition"], ["am-lyne-william-starling", "am-meyer-mary-mcdowell"], ["ml-jean-shepard-1893"]],
+["ml-jean-shepard-jr-1916", "Jean Shepard", "Milner", "M", "1916–1916", "First child of Jean and Sue Milner, who lived one day", ["Born 27 Jul 1916; died 28 Jul 1916: Weak", "Listed as 'Jean S. (decd.)' among his parents' children in Who's Who in Indiana, 1957: Proven"], ["ml-jean-shepard-1893", "am-lyne-sue"], []],
+["ml-susannah-lyne-1923", "Susannah Lyne", "Milner", "F", "1923–2006", "Elder daughter of Jean and Sue Milner; married name Day", ["Born 22 Jan 1923, Indianapolis: Weak", "Listed as a child of Jean S. Milner in Who's Who in Indiana, 1957: Proven", "Listed by Wurts' Magna Charta as Susannah Lyne Milner Day, claiming descent from Gilbert de Clare and King Louis I: Weak", "Married name Day; died 19 Jul 2006: Weak"], ["ml-jean-shepard-1893", "am-lyne-sue"], []],
+["ml-benjamin-charles-1860", "Benjamin Charles", "Milner", "M", "1860–1940", "Atlanta insurance man; later of Louisville", ["Father of Rev. Jean Shepard Milner: Proven", "Born 13 Nov 1860; died 5 Jun 1940: Weak", "Married Mary Ann Whitner, 1885: Weak", "Buried Cave Hill Cemetery, Louisville, Kentucky: Weak"], ["ml-benjamin-charles-1832", "ml-martha-frances-brown-1838"], ["wh-mary-ann-1861"]],
+["wh-mary-ann-1861", "Mary Ann", "Whitner", "F", "1861–1953", "Atlanta-born mother of Rev. Jean S. Milner; niece of Gov. Howell Cobb", ["Mother of Rev. Jean Shepard Milner: Proven", "Daughter of Maj. John Charles Whitner and Sarah Martha Cobb: Likely", "Born 1861; died 1953: Weak", "Listed in 1906 as Mary A. Whitner, wife of B. C. Milner, with children Charles W., B. C., Jean S. and John Cobb Milner: Likely"], ["wh-john-charles-1831", "cb-sarah-martha-1831"], ["ml-benjamin-charles-1860"]],
+["ml-benjamin-charles-1832", "Benjamin Charles", "Milner", "M", "1832–1902", "Of Barnesville, Lamar County, Georgia", ["Born 10 Jun 1832; died 11 Mar 1902; buried Zebulon Street Cemetery, Barnesville, Georgia: Weak", "Father of Benjamin Charles Milner (1860–1940) and of Jean Shepherd Milner (1872–1891): Likely", "Son of Willis J. Milner; brother of John Turner Milner, a founder of Birmingham, Alabama: Weak"], ["ml-willis-1798", "ml-elizabeth-turner-1803"], ["ml-martha-frances-brown-1838"]],
+["ml-martha-frances-brown-1838", "Martha Frances", "Brown", "F", "1838–1910", "Wife of Benjamin Charles Milner of Barnesville", ["Wife of Benjamin Charles Milner (1832–1902), mother of eleven children: Weak"], [], ["ml-benjamin-charles-1832"]],
+["ml-jean-shepherd-1872", "Jean Shepherd", "Milner", "M", "1872–1891", "Uncle and namesake of Rev. Jean S. Milner", ["Born at Dadeville, Alabama, 1872; died 25 Jan 1891, aged 18: Likely"], ["ml-benjamin-charles-1832", "ml-martha-frances-brown-1838"], []],
+["ml-willis-1798", "Willis J.", "Milner", "M", "1798–1864", "Georgia planter; father of the Birmingham engineer John T. Milner", ["Born 1798, Wilkes County, Georgia; died 1864: Weak", "Middle name given as Joshua (Find a Grave) and Jay (Alabama biographies): Weak", "Son of John Milner Jr. and Eunice Callaway: Weak"], ["ml-john-1775", "ml-eunice-callaway"], ["ml-elizabeth-turner-1803"]],
+["ml-elizabeth-turner-1803", "Elizabeth Harrell", "Turner", "F", "1803–1836", "Wife of Willis J. Milner", ["Wife of Willis J. Milner; given as Elizabeth Harrell Turner (Find a Grave) and Mary Ann Turner (Alabama biographies of her son): Weak"], [], ["ml-willis-1798"]],
+["ml-john-turner-1826", "John Turner", "Milner", "M", "1826–1898", "Civil engineer; a founder of Birmingham, Alabama", ["Born 29 Sep 1826, Pike County, Georgia; died 18 Aug 1898, Birmingham: Likely", "Son of Willis J. Milner and a Turner mother: Likely", "Surveyed railroads and mines in Alabama; state senator: Likely"], ["ml-willis-1798", "ml-elizabeth-turner-1803"], []],
+["ml-john-1775", "John", "Milner", "M", "1775–1841", "Son of Capt. John Milner; Wilkes and Pike counties, Georgia", ["Born 17 Oct 1775, Wilkes County; died 21 Jan 1841, Pike County, Georgia: Weak", "Named among the heirs in his father's 1812 estate division: Likely"], ["ml-john-1746", "ml-elizabeth-godwin-1748"], ["ml-eunice-callaway"]],
+["ml-eunice-callaway", "Eunice", "Callaway", "F", "", "Wife of John Milner Jr.", ["Wife of John Milner (1775–1841): Weak"], [], ["ml-john-1775"]],
+["ml-john-1746", "John", "Milner", "M", "c.1746–1812", "Revolutionary captain; Baptist exhorter at Fishing Creek, Wilkes County", ["Born about 1746, place unproven (England, Virginia and South Carolina are all claimed): Tradition", "Served in South Carolina and Georgia forces in the Revolution; the SAR accepted him as Captain in Georgia troops in 1929: Likely", "Land grants on Fishing Creek and Beaverdam Creek, Wilkes County, Georgia, 1783–84: Weak", "Died intestate in Oglethorpe County, Georgia; estate divided 20 May 1812: Likely", "Kinship to William Pitt, Earl of Chatham: Tradition"], [], ["ml-elizabeth-godwin-1748"]],
+["ml-elizabeth-godwin-1748", "Elizabeth", "Godwin", "F", "c.1748–1812", "Wife of Capt. John Milner", ["Wife of Capt. John Milner; said to come from Nansemond County, Virginia: Weak", "Turned back Tories who tried to drive off the family's slaves during the Revolution (story told in Campbell's Georgia Baptists, 1847): Tradition"], [], ["ml-john-1746"]],
+["wh-john-charles-1831", "John Charles", "Whitner", "M", "1831–1906", "Atlanta insurance man; on Gen. Howell Cobb's staff in the Civil War", ["Son of Benjamin Franklin Whitner and Eliza Ann Spann: Weak", "Served on the staff of Gen. Howell Cobb: Weak", "Died 1906, Atlanta: Weak"], [], ["cb-sarah-martha-1831"]],
+["cb-sarah-martha-1831", "Sarah Martha", "Cobb", "F", "1831–1906", "Sister of Howell Cobb and Gen. T. R. R. Cobb", ["Daughter of John Addison Cobb and Sarah Robinson Rootes: Likely", "Funeral held at the home of W. J. Milner, Atlanta, 1906 (Atlanta Constitution, 1 Nov 1906, not read): Weak", "Named as \"Martha, wife of Major J. C. Whitner\" among the children of Col. John A. Cobb in the 1870 memorial volume of her brother Howell Cobb: Likely"], ["cb-john-addison-1783", "rt-sarah-robinson-1792"], ["wh-john-charles-1831"]],
+["cb-john-addison-1783", "John Addison", "Cobb", "M", "1783–1855", "Georgia planter; father of Howell and T. R. R. Cobb", ["Father of Howell Cobb, Thomas R. R. Cobb and Sarah Martha (Cobb) Whitner: Likely", "Born 5 Jan 1783, North Carolina; died 21 Nov 1855: Likely", "Son of John Cobbs and Mildred Lewis (named by the 1896 Rootes genealogy and the 1902 and 1910 Lewis and Cobb articles; his children carry the names Howell, Mildred Lewis and Mary Willis; no record naming him as son has yet been read): Likely", "Married Sarah Robinson Rootes, 11 Apr 1812: Likely", "\"John A. Cobb, Esq. of Jefferson county\", 1814; Collector of the Revenue, 2nd District of Georgia, 1815: Likely", "Second cousin twice removed of George Washington: Likely"], ["cb-john-cobbs", "lw-mildred-c1752"], ["rt-sarah-robinson-1792"]],
+["rt-sarah-robinson-1792", "Sarah Robinson", "Rootes", "F", "1792–1865", "Virginia-born mother of the Georgia Cobbs", ["Wife of John Addison Cobb: Likely", "Descended from Col. George Reade through her great-grandmother Mildred (Reade) Rootes, granddaughter of George Reade: Likely", "Born 20 Sep 1792 (family Bible, as published): Likely"], ["rt-thomas-reade-1763", "bt-sarah-ryng-1765"], ["cb-john-addison-1783"]],
+["cb-howell-1815", "Howell", "Cobb", "M", "1815–1868", "Governor of Georgia, Speaker of the U.S. House, Secretary of the Treasury", ["Son of John Addison Cobb and Sarah Robinson Rootes; great-uncle of Rev. Jean S. Milner: Likely"], ["cb-john-addison-1783", "rt-sarah-robinson-1792"], []],
+["am-lyne-william-starling", "William Starling", "Lyne", "M", "1853–", "Boyle County farmer and Jersey cattle breeder, later of Lexington", ["Born 7 Jan 1853, son of Henry Lyne and Sarah Carneal Starling: Likely", "Married Mary McDowell Meyer, daughter of Dr. J. M. Meyer of Boyle County, 16 Dec 1875: Likely", "Bought land in Boyle County, built a handsome home, farmed and raised fine Jersey cattle (1887): Likely", "Of Lexington, Kentucky, by 1915: Likely", "Possibly the W. S. Lyne who was a U.S. storekeeper-gauger at the James E. Pepper distillery, Lexington: Weak"], ["am-lyne-henry", "am-starling-sarah-carneal"], ["am-meyer-mary-mcdowell"]],
+["am-meyer-mary-mcdowell", "Mary McDowell", "Meyer", "F", "c.1855–1950", "Daughter of a Boyle County physician; mother of seven", ["Daughter of Dr. J. M. Meyer, a leading physician of Boyle County, Kentucky: Likely", "Married William Starling Lyne, 16 Dec 1875: Likely", "Seven children born 1876–1894, the youngest Sue Swigert Lyne: Likely", "Daughter of Dr. John M. Meyer and Mary Reed McDowell; named as 'Mrs. W. S. Lyne, of Lexington' among his surviving children in 1902: Proven", "Born about 1855-56 in Boyle County, Kentucky: Weak", "Died 1950 in Fayette County, Kentucky: Weak", "Great-granddaughter of Col. Joseph McDowell and great-great-granddaughter of Judge Samuel McDowell; Dr. Ephraim McDowell was her great-grand-uncle, not an ancestor: Likely"], ["am-meyer-john-m", "am-mcdowell-mary-reed"], ["am-lyne-william-starling"]],
+["am-lyne-henry", "Henry", "Lyne", "M", "", "Grandson of General Samuel Hopkins, founder of Henderson, Kentucky", ["Eldest son of George Lyne and Martha Isabella Hopkins: Likely", "Married (1) Sarah Carneal Starling, 1849 (2 January per Henderson County history, 2 June per the Harris Record): Likely", "Children by Sarah: George (1849), William Starling (1853), Susanna Starling (1855), James (1858–1859): Likely", "Married (2) Ann Kelly, niece of Governor Lazarus W. Powell; children Deacon, Mattie, Laura, John and Harry: Likely"], ["am-lyne-george", "am-hopkins-martha-isabella"], ["am-starling-sarah-carneal"]],
+["am-starling-sarah-carneal", "Sarah Carneal", "Starling", "F", "1823–1859", "Eldest daughter of Col. Edmund L. Starling of Henderson", ["Born 11 Feb 1823: Likely", "Married Henry Lyne, 1849: Likely", "Died 23 Apr 1859: Likely"], ["am-starling-edmund-lyne", "am-todd-anna-maria"], ["am-lyne-henry"]],
+["am-lyne-george", "George", "Lyne", "M", "", "Married a daughter of General Samuel Hopkins", ["Married Martha Isabella Hopkins, 1819: Likely"], [], ["am-hopkins-martha-isabella"]],
+["am-hopkins-martha-isabella", "Martha Isabella", "Hopkins", "F", "1796–1822", "Daughter of Gen. Samuel Hopkins", ["Born 1796, daughter of Maj. Gen. Samuel Hopkins: Likely", "Married George Lyne, 1819: Likely", "Died 1822: Likely"], ["am-hopkins-samuel"], ["am-lyne-george"]],
+["am-hopkins-samuel", "Samuel", "Hopkins", "M", "1753–1819", "Revolutionary officer and War of 1812 general who laid out Henderson, Kentucky", ["Born 1753, Virginia; died 1819: Likely", "Revolutionary War officer, accepted as a patriot ancestor in DAR lineage books: Likely", "Agent for Richard Henderson & Co. who located the town of Henderson, Kentucky: Likely", "Major general of Kentucky troops in the War of 1812: Likely"], [], []],
+["am-starling-edmund-lyne", "Edmund Lyne", "Starling", "M", "1795–1869", "Henderson County magistrate and gentleman farmer", ["Born 9 May 1795, Mecklenburg County, Virginia, son of William Starling and Susanna Lyne: Likely", "Married Anna Maria Todd, daughter of Justice Thomas Todd, at Frankfort: Likely", "Farmed in Logan County, then from 1830 in Henderson County; magistrate 1835–1850: Likely", "Died 30 Aug 1869, Henderson, Kentucky: Likely"], ["am-starling-william", "am-lyne-susanna"], ["am-todd-anna-maria"]],
+["am-todd-anna-maria", "Anna Maria", "Todd", "F", "–1862", "Daughter of Justice Thomas Todd", ["Daughter of Thomas Todd and Elizabeth Harris: Likely", "Married Edmund Lyne Starling: Likely", "Died 15 Dec 1862: Likely"], ["am-todd-thomas", "am-harris-elizabeth"], ["am-starling-edmund-lyne"]],
+["am-todd-thomas", "Thomas", "Todd", "M", "1765–1826", "Kentucky founder and Justice of the U.S. Supreme Court", ["Born 23 Jan 1765, son of Richard Todd and Elizabeth Richards of King and Queen County, Virginia: Likely", "Served six months in the Manchester cavalry of Richmond against Arnold's invasion, winter 1780: Likely", "Secretary of the Danville conventions that formed the state of Kentucky, 1784–1792: Likely", "Chief justice of the Kentucky Court of Appeals; appointed to the U.S. Supreme Court by President Jefferson, 1807: Likely", "Married (2) 6 Apr 1812 Lucy Payne Washington, widow of George Steptoe Washington and sister of Dolley Madison: Likely", "Died 7 Feb 1826, Frankfort, Kentucky: Likely"], [], ["am-harris-elizabeth"]],
+["am-harris-elizabeth", "Elizabeth", "Harris", "F", "", "First wife of Justice Thomas Todd", ["Of the Harris family of Bucks County, Pennsylvania, who moved to Kentucky: Likely", "Married Thomas Todd; buried Frankfort Cemetery: Likely"], [], ["am-todd-thomas"]],
+["am-starling-william", "William", "Starling", "M", "1756–1826", "Virginia militia colonel who settled near Harrodsburg", ["Born 4 Sep 1756, King William County, Virginia: Likely", "Married Susanna Lyne, 1774: Likely", "Colonel of a Virginia regiment raised against Arnold's invasion; accepted as a DAR patriot: Likely", "Moved to Mercer County, Kentucky, near Harrodsburg, 1794; merchant, legislator, assistant judge (1806): Likely", "Died 25 Dec 1826: Likely"], [], ["am-lyne-susanna"]],
+["am-lyne-susanna", "Susanna", "Lyne", "F", "1757–1802", "Daughter of Col. William Lyne of King William County", ["Daughter of Colonel William Lyne, King William County, Virginia: Likely", "Married William Starling, 1774: Likely", "Died 7 Sep 1802: Weak"], [], ["am-starling-william"]],
+["al-baldesaar", "Balthasar (Baldesaar)", "Alig", "M", "fl. 1852", "Landowner and cattle dealer in the Grisons, Switzerland", ["Father of George Alig; named Baldesaar in the 1923 family sketch: Likely", "One of the largest landowners in his part of Switzerland, in cattle (family account): Tradition", "Christian Balthasar, c. 1808–1875 (public tree): Weak"], [], ["al-marianna-casanova"]],
+["al-marianna-casanova", "Marianna", "Casanova", "F", "fl. 1852", "Mother of George Alig, of a Romansh Grisons family", ["Mother of George Alig (1923 family sketch): Likely", "Maria Anna, c. 1811–1886 (public tree): Weak"], [], ["al-baldesaar"]],
+["al-george-1852", "George", "Alig", "M", "1852–1941", "Swiss immigrant who founded the Home Stove Company of Indianapolis", ["Born 22 Feb 1852, Grisons (Graubünden), Switzerland: Likely", "Banking at La Rochelle with a brother, then the family cattle trade: Tradition", "Came to America 1872; D. Root & Co., then manager of the Indianapolis Stove Co. from 1874: Likely", "Founded the Home Stove Co. 1 Jun 1893; 250+ hands, 36,000 stoves in 1906: Proven", "Married Cornelia C. Schirmer, Indianapolis, 8 Jan 1877 (public tree says 1878): Likely", "32nd-degree Mason, Knight Templar, vice-president of the Männerchor, 1923: Likely", "Died 16 Jan 1941, Indianapolis; buried Crown Hill: Weak"], ["al-baldesaar", "al-marianna-casanova"], ["al-cornelia-schirmer"]],
+["al-cornelia-schirmer", "Cornelia Charlotte", "Schirmer", "F", "1848–1913", "Wife of George Alig; her maiden name became Clarence's middle name", ["Married George Alig at Indianapolis, Jan 1877/78: Likely", "Called Cornelia Charlotta (Schirmer) Alig in the National Cyclopaedia: Likely", "Born 26 Dec 1848; died 13 Sep 1913; Crown Hill: Weak"], [], ["al-george-1852"]],
+["al-george-jr-1879", "George Guido", "Alig", "M", "1879–1958", "President of the Home Stove Co. after his father", ["Secretary-treasurer of Home Stove 1907: Proven", "President-treasurer of Home Stove, 3833 N Carrollton, 1937: Proven", "Married Theresa Bell: Proven", "Dates 1879–1958 (public tree): Weak"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-delos-1880", "Delos Andrew", "Alig", "M", "1880–1959", "Indianapolis lawyer", ["Married Isabella Kimple, 1608 Park Av, 1921: Proven", "Lawyer, 1937: Proven", "Dates (public tree): Weak"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-otto-1882", "Otto Fidele", "Alig", "M", "1882–1933", "Superintendent of the Home Stove works", ["Named in his father's 1923 sketch: Likely", "Dates (public tree): Weak"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-stella-1884", "Stella L.", "Alig", "F", "1884–1921", "Daughter of George and Cornelia", ["Miss Stella Alig, 1921 Blue Book: Proven", "Deceased by 1923 (father's sketch): Likely"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-agnes-1888", "Agnes Marie", "Alig", "F", "1888–1963", "Mrs. Abram Mauzy Parry", ["Married A. M. Parry; 1959 N Meridian (Blue Book): Likely", "Dates (public tree): Weak"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-cornelius-1891", "Cornelius Oscar", "Alig", "M", "1891–1975", "Treasurer of the Union Trust Company", ["Married Cecilia Wulsin, 4420 Washington Blvd, 1921: Proven", "Treasurer, Union Trust Co., 1937: Proven", "Dates (public tree): Weak"], ["al-george-1852", "al-cornelia-schirmer"], []],
+["al-clarence-1886", "Clarence Schirmer", "Alig", "M", "1886–1941", "Stove-company officer and First World War engineer officer; Vincent's father", ["Middle name is his mother's maiden name, Schirmer: Likely", "Second lieutenant, supply officer, 113th Engineer Train; France 1918–19: Proven", "Military Order of Foreign Wars; 4056 Broadway, 1921: Proven", "Married Marjory Hill Stalnaker, 20 Aug 1917: Weak", "Sales manager (1926), later vice-president and secretary of the Home Stove Co.; 5650 N Meridian, 1937: Proven", "Board of Trade director 1936, 1940: Weak", "Born 4 Dec 1886; died 27 Feb 1941; Crown Hill: Weak"], ["al-george-1852", "al-cornelia-schirmer"], ["al-marjory-stalnaker-1895"]],
+["al-marjory-stalnaker-1895", "Marjory Hill", "Stalnaker", "F", "1895–1959", "Banker's only daughter; mother of seven Aligs", ["Only daughter of Frank D. Stalnaker by Maude Hill (Dunn 1919): Likely", "Mrs. Clarence S. Alig, 1921: Proven", "Mrs. Paul W. Weer, 5650 Meridian, 1950 census: Proven", "Born 11 Oct 1895; died 28 Sep 1959; Crown Hill: Weak"], ["al-frank-stalnaker-1859", "al-maude-hill-1862"], ["al-clarence-1886", "al-paul-weer-1891"]],
+["al-paul-weer-1891", "Paul Wiley", "Weer", "M", "c. 1891–1956", "Indiana Historical Society anthropologist; Marjory's second husband", ["Head of household at 5650 Meridian, 59, anthropologist, Historical Society, 1950: Proven", "Stepfather of the Alig children (1946 Echo): Likely", "Died 1956 (public tree): Weak"], [], ["al-marjory-stalnaker-1895"]],
+["al-clarence-jr-1920", "Clarence Schirmer Jr.", "Alig", "M", "1920–1946", "Lieutenant, Purdue graduate, died on terminal leave", ["Instructor at Fort Belvoir, a year in the South Pacific and Manila: Likely", "Died 21 Sep 1946, Methodist Hospital, Indianapolis: Likely", "Born 11 Mar 1920: Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-frank-1921", "Frank Stalnaker", "Alig", "M", "1921–2006", "Second son", ["Brother in the 1946 Echo: Likely", "Dates (public tree): Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-barbara-1922", "Barbara Marjory", "Alig", "F", "1922–2001", "Mrs. Everett Smith", ["Sister in the 1946 Echo: Likely", "Married Everett Smith (Vincent's obituary): Likely", "Dates (public tree): Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-eldon-1924", "Eldon Lloyd", "Alig", "M", "1924–2002", "Fourth son", ["Brother in the 1946 Echo: Likely", "Dates (public tree): Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-agnes-1925", "Agnes Maude", "Alig", "F", "1925–2011", "Chemist; Mrs. James Failey; keeper of the Hill family history", ["Chemist with a pharmaceutical company, 1950: Proven", "Married James Failey (Vincent's obituary): Likely", "Source for the John Fitch Hill House National Register nomination: Likely", "Dates (public tree): Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-martha-1926", "Martha Stalnaker", "Alig", "F", "1926–2006", "Sixth child", ["Sister in the 1946 Echo: Likely", "Dates (public tree): Weak"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], []],
+["al-frank-stalnaker-1859", "Frank Douglas", "Stalnaker", "M", "1859–1932", "President of the Indiana National Bank", ["Born Bloomfield, Davis Co., Iowa, 31 Dec 1859: Likely", "Son of Lemuel E. Stalnaker of Parkersburg, W.Va., and Martha J. Jamieson: Likely", "Came to Indianapolis 1879; Lilly & Stalnaker hardware from 1885: Likely", "President of Capital National Bank 1906, then Indiana National Bank: Likely", "Married Maude Hill, 8 Oct 1890; then Mrs. Cecilia Mansur Wulsin, 25 Aug 1914: Likely", "Died 9 Aug 1932; Scottish Rite funeral: Likely"], ["al-lemuel-stalnaker", "al-martha-jamieson"], ["al-maude-hill-1862"]],
+["al-lemuel-stalnaker", "Lemuel E.", "Stalnaker", "M", "d. Tennessee", "Builder and railway car-works superintendent from Parkersburg", ["Born Parkersburg, (West) Virginia; pioneer of Iowa; builder at Sioux City: Likely", "Car-works superintendent, Cambridge City, then Indianapolis from 1879: Likely", "Died at McMinnville, Tennessee, aged 68: Likely"], [], ["al-martha-jamieson"]],
+["al-martha-jamieson", "Martha J.", "Jamieson", "F", "d. Indianapolis", "Indiana-born mother of Frank D. Stalnaker", ["Born in Indiana; married Lemuel E. Stalnaker at Sioux City: Likely", "Died at Indianapolis aged 65: Likely", "Children Frank D., William E., Olive (Mrs. Charles Faulkner): Likely"], [], ["al-lemuel-stalnaker"]],
+["al-maude-hill-1862", "Maude Grant", "Hill", "F", "1862–1910", "Marjory's mother, raised in Milwaukee and Chicago", ["Native of Indianapolis, raised in Milwaukee and Chicago: Likely", "Married Frank D. Stalnaker 8 Oct 1890; died 1910: Likely", "Daughter of James Boone Hill and Lorinda Ellen Small: Likely"], ["al-james-boone-hill-1840", "al-lorinda-small"], ["al-frank-stalnaker-1859"]],
+["al-james-boone-hill-1840", "James Boone", "Hill", "M", "1840–1908", "Railroad freight agent; the source of the name Boone", ["Born Indianapolis 16 Mar 1840; DePauw A.B., A.M. 1862: Likely", "General freight agent of the Pennsylvania lines west of Pittsburgh: Likely", "Son of John Fitch Hill; owned the Hill house 1867–91: Likely", "Vincent Boone Alig's great-grandfather: Likely"], ["al-john-fitch-hill-1812", "al-susan-grant"], ["al-lorinda-small"]],
+["al-lorinda-small", "Lorinda Ellen", "Small", "F", "", "Wife of James Boone Hill", ["Mother of Maude Grant Hill (Encyclopedia of Indianapolis): Likely"], [], ["al-james-boone-hill-1840"]],
+["al-john-fitch-hill-1812", "John Fitch", "Hill", "M", "1812–1889", "Ohio-born nurseryman whose 1850s house is on the National Register", ["Born Ohio 1812; brick maker, grocer, then nurseryman (Beech Wood Nursery): Likely", "Brother-in-law of the banker Calvin Fletcher: Likely", "House at 1523 Southeastern Av, c. 1852, National Register: Likely", "Died April 1889: Likely"], [], ["al-susan-grant"]],
+["al-susan-grant", "Susan", "Grant", "F", "d. 1888", "Wife of John Fitch Hill", ["Susan Grant Hill, died 1888 (NRHP nomination): Likely"], [], ["al-john-fitch-hill-1812"]],
+["cb-john-cobbs", "John", "Cobbs", "M", "d. c.1803", "Goochland-born planter; married Mildred Lewis in Granville County, N.C., 1769; later of Jefferson County, Georgia", ["Married Mildred Lewis, Granville County, N.C., 6 Sep 1769; Howell Lewis surety on the bond: Likely", "Listed in the 1784 Goochland County, Va., tax list as \"John Cobbs (Georgia)\": Likely", "Father of Howell Cobb (1772–1818), Mary Willis (Polly) Cobb and John Addison Cobb (1783–1855): Likely", "\"Col. John Cobbs\" polled 176 votes for representative of Jefferson County, Georgia, Oct 1799; his property was taken in execution for Robert Flournoy (husband of his daughter Polly), Jan 1801 (the notices are Proven; that he is the same man is Likely): Likely", "Married secondly Anne Lewis, Mildred's sister, Granville County, 1786 (index only): Weak", "Died about 1803: Weak"], [], ["lw-mildred-c1752"]],
+["lw-mildred-c1752", "Mildred", "Lewis", "F", "c.1752–c.1785", "Granville County daughter of Howell Lewis; wife of John Cobbs; grandmother of Gov. Howell Cobb", ["Daughter of Howell Lewis of Granville County, N.C.: Likely", "Married John Cobbs, 6 Sep 1769, Granville County: Likely", "Named as \"Mildred Cobb, deceased\" in her father's will of 1812: Likely", "The family's 1941 chart dates the marriage 1760 (Tradition); the bond abstract dates it 1769: Likely", "Died about 1785: Weak"], ["lw-howell-1731", "wl-isabella-1733"], ["cb-john-cobbs"]],
+["cb-howell-1772", "Howell", "Cobb", "M", "1772–1818", "Captain, U.S. Army; congressman from Georgia 1807–12; uncle of Gov. Howell Cobb", ["Born 3 Aug 1772; died 26 May 1818: Likely", "Son of John Cobbs and Mildred Lewis: Likely", "Married Martha Jacqueline Rootes, 8 May 1810, elder sister of his brother John Addison Cobb's wife; no children: Likely"], ["cb-john-cobbs", "lw-mildred-c1752"], []],
+["lw-howell-1731", "Howell", "Lewis", "M", "1731–1813", "Of \"Elmwood,\" Grassy Creek, Granville County, N.C.; great-grandfather of Gov. Howell Cobb", ["Born 13 Sep 1731, son of Charles Lewis of The Byrd, Goochland County, Va.: Likely", "Named as son and executor in his father's will, 21 Sep 1779: Likely", "Moved to Granville County, N.C., c.1757: Likely", "Surety on the marriage bond of John Cobbs and Mildred Lewis, 6 Sep 1769: Likely", "Will dated 17 Aug 1812, proved Feb 1814, Granville County, names daughter Mildred Cobb (deceased) and granddaughters Polly Cobb and Polly Flournoy: Likely", "Second cousin of George Washington (both great-grandsons of Augustine Warner and Mildred Reade): Likely", "Died 26 Nov 1813: Weak"], ["lw-charles-1696", "hw-mary-howell"], ["wl-isabella-1733"]],
+["wl-isabella-1733", "Isabella", "Willis", "F", "1733–1813", "Daughter of Col. Henry Willis, founder of Fredericksburg; wife of Howell Lewis", ["Daughter of Col. Henry Willis of Fredericksburg and Mildred Howell: Likely", "Born 10 Jun 1733: Likely", "Her given name is recorded as Isabella (Granville deed, 1767), Mary (1769 deed) and Elizabeth (Willis family account); \"Mary Isabella\" is a compiler's reconciliation (grade is for Isabella): Likely", "Died 5 Sep 1813: Weak"], [], ["lw-howell-1731"]],
+["lw-charles-1696", "Charles", "Lewis", "M", "1696–1779", "Of Chemokins, New Kent, and The Byrd, Goochland County, Virginia", ["Son of John Lewis of Abingdon parish, Gloucester (Warner Hall), who deeded him Chemokins, New Kent, 13 Oct 1717: Proven", "Patented 1,850 acres on Tye River, then Goochland (later Albemarle), 25 Jul 1741; his eldest son John was of full age in 1760: Proven", "Mother Elizabeth Warner: Likely", "Born 1696: Likely", "Married Mary Howell: Likely", "Will dated 21 Sep 1779, proved Goochland 20 Dec 1779, names wife Mary and children John, Charles, Howell, Robert, Elizabeth Kennon, Anne Taylor, Frances Lewis and the children of James (deceased); witnessed by Milley Cobbs: Likely"], ["lw-john-1669", "wr-elizabeth-1672"], ["hw-mary-howell"]],
+["hw-mary-howell", "Mary", "Howell", "F", "d. 1783", "Wife of Charles Lewis of The Byrd", ["Wife of Charles Lewis, named in his will, 1779: Likely", "Daughter of John Howell of King and Queen County: Weak", "Died in Goochland, 1783: Weak"], [], ["lw-charles-1696"]],
+["lw-john-1669", "John", "Lewis", "M", "1669–1725", "Of Warner Hall, Gloucester County; member of the Council of Virginia from 1715", ["Of Abingdon parish, Gloucester County; deeded Chemokins to his son Charles, 1717: Proven", "Husband of Elizabeth, surviving daughter of Augustine and Mildred Warner, by 1715 (York County deed recital): Likely", "Born 30 Nov 1669; died 14 Nov 1725 (Warner Hall tombstone, as published): Likely", "Member of the Council, 1715: Likely"], [], ["wr-elizabeth-1672"]],
+["wr-elizabeth-1672", "Elizabeth", "Warner", "F", "1672–1720", "Daughter of Augustine Warner Jr. of Warner Hall; sister of George Washington's grandmother", ["Daughter and coheir of Augustine Warner and Mildred his wife; wife of John Lewis (York County deed, 1715, as abstracted): Likely", "Sister of Mildred Warner, wife of Lawrence Washington and grandmother of George Washington: Likely", "Born at Chesake 24 Nov 1672; died at Warner Hall 5 Feb 1719/20 (tombstone, as published): Likely"], ["wr-augustine-1643", "rd-mildred"], ["lw-john-1669"]],
+["wr-augustine-1643", "Augustine", "Warner", "M", "1643–1681", "Of Warner Hall, Gloucester; Speaker of the House of Burgesses; great-grandfather of George Washington", ["Husband of Mildred, daughter of George Reade; she survived him as his relict: Proven", "Sons Robert and George died without issue; daughters Elizabeth (Lewis), Mildred (Washington) and Mary (Smith) were his coheirs: Likely", "Speaker of the House of Burgesses: Likely"], [], ["rd-mildred"]],
+["rd-mildred", "Mildred", "Reade", "F", "d. c.1694", "Daughter of Col. George Reade; wife of Augustine Warner Jr.", ["Daughter of George Reade, who gave her land at Cheesecake, Gloucester; relict of Augustine Warner: Proven", "Sister of Robert, Francis, Benjamin and Thomas Reade: Proven", "Will dated 4 Jan 1694 (recited in a 1769 act of Assembly): Proven"], ["rd-george-1608", "mt-elizabeth"], ["wr-augustine-1643"]],
+["rd-george-1608", "George", "Reade", "M", "1608–1671", "Secretary of the colony pro tem. 1640; burgess; member of the Council of Virginia", ["Father of Mildred (Warner) and Thomas Reade, among others: Proven", "Married Elizabeth, daughter of Capt. Nicolas Martiau: Likely", "Came to Virginia 1637; acting Secretary 1640; burgess 1649 and 1656; councillor from 1657/8: Likely", "Will admitted to probate in the General Court, 20 Nov 1671 (the family chart says 1674): Likely", "Son of Robert Reade of Linkenholt and Mildred Windebank (journal argument from English wills, not read): Likely", "Descent from the Plantagenet kings and Charlemagne through Windebank and Dymoke: Tradition"], [], ["mt-elizabeth"]],
+["mt-elizabeth", "Elizabeth", "Martiau", "F", "", "Daughter of Capt. Nicolas Martiau, the Huguenot patentee at York", ["Named in her father Nicolas Martiau's will (dated 1 Mar 1656, proved York 24 Apr 1657) as wife of Col. George Reade: Likely"], [], ["rd-george-1608"]],
+["rt-thomas-reade-1763", "Thomas Reade", "Rootes", "M", "1763–1824", "Fredericksburg and White Marsh lawyer; father of Sarah Robinson (Rootes) Cobb", ["Born 23 Feb 1763; died 23 Jan 1824: Likely", "Married Sarah Ryng Battaile; children include Martha Jacqueline (m. Howell Cobb) and Sarah Robinson (m. John Addison Cobb): Likely", "Member of the House of Delegates, 1793: Likely", "Wrote in 1816 that his grandmother Mildred Reade, daughter of Thomas Reade and Lucy Gwyn, married Maj. Philip Rootes (his own account, as published): Likely"], ["rt-thomas-reade-elder"], ["bt-sarah-ryng-1765"]],
+["bt-sarah-ryng-1765", "Sarah Ryng", "Battaile", "F", "1765–1811", "Mother of Sarah Robinson (Rootes) Cobb", ["Born May 1765; died 13 Mar 1811 (family Bible, as published): Likely", "Wife of Thomas Reade Rootes: Likely"], [], ["rt-thomas-reade-1763"]],
+["rt-thomas-reade-elder", "Thomas Reade", "Rootes", "M", "", "Second son of Maj. Philip Rootes and Mildred Reade", ["Second son of Philip Rootes and Mildred Reade, and father of Thomas Reade Rootes (1763–1824): Likely", "Married Maria Smith of Shooter's Hill, 8 Feb 1768 (Middlesex records); she cannot be the mother of a son born 1763 (grade is for the Smith–Warner route): Weak"], ["rt-philip-d1756", "rd-mildred-rootes"], []],
+["rt-philip-d1756", "Philip", "Rootes", "M", "d. 1756", "Of Rosewall, King and Queen County", ["Justice of King and Queen, 1739; will dated 3 Aug 1756: Likely", "Married Mildred, daughter of Thomas Reade: Likely"], [], ["rd-mildred-rootes"]],
+["rd-mildred-rootes", "Mildred", "Reade", "F", "", "Daughter of Thomas Reade and Lucy Gwyn; wife of Maj. Philip Rootes", ["Daughter of Thomas Reade and Lucy Gwyn, wife of Philip Rootes (her grandson's 1816 account): Likely"], ["rd-thomas-gloucester", "gw-lucy"], ["rt-philip-d1756"]],
+["rd-thomas-gloucester", "Thomas", "Reade", "M", "", "Of Gloucester; son of Col. George Reade", ["Brother of Mildred (Reade) Warner, so son of George Reade; married Lucy Gwynn; sons Thomas and John Reade, clerk: Proven"], ["rd-george-1608", "mt-elizabeth"], ["gw-lucy"]],
+["gw-lucy", "Lucy", "Gwynn", "F", "", "Daughter of Edmund Gwynn of Gloucester; wife of Thomas Reade", ["Daughter of Edmund Gwynn (will dated 10 Mar 1683); married Thomas Reade of Gloucester: Proven"], [], ["rd-thomas-gloucester"]],
+["am-meyer-john-m", "John M.", "Meyer", "M", "1817–1901", "Country doctor on Salt River, Boyle County, for nearly fifty years", ["Born 1 Dec 1817 at Barnwell, South Carolina: Likely", "Came to Kentucky Feb 1835; Centre College A.B. 1840, A.M. 1843: Likely", "Pupil of Benjamin W. Dudley; M.D., Medical Department of Transylvania University, March 1843: Likely", "Married Mary, daughter of Capt. Samuel McDowell, 12 Dec 1844: Likely", "Practised on Salt River near Danville 1843–1891, much of it among the poor without charge; moved to Danville 1891: Proven", "Elder of First Presbyterian Church, Danville, more than forty years; a Democrat and temperance advocate: Proven", "Died Thursday 5 Sep 1901, aged 84: Proven", "Son of Michael Meyer (b. 1780 Barnwell District, d. c.1836) and Rebecca Jackson; grandson of Davis Meyer of Pennsylvania: Weak"], ["am-meyer-michael", "am-jackson-rebecca"], ["am-mcdowell-mary-reed"]],
+["am-mcdowell-mary-reed", "Mary Reed", "McDowell", "F", "1823–1886", "Only child of Samuel McDowell and Maria Ball; wife of Dr. J. M. Meyer", ["Only daughter of Maria (Ball) McDowell, deceased by 1855, and Capt. Samuel McDowell: Likely", "Born 18 Jul 1823: Weak", "Married Dr. John M. Meyer 12 Dec 1844: Likely", "With her husband, sold her share of the Philadelphia estate of Joseph Ball as an heir of her grandfather Thomas Ball, deed of 26 Oct 1855: Likely", "Died 1 Jul 1886 (a 1981 compilation says 1885): Likely"], ["am-mcdowell-samuel-capt", "am-ball-maria"], ["am-meyer-john-m"]],
+["am-meyer-michael", "Michael", "Meyer", "M", "1780–c.1836", "South Carolina father of Dr. J. M. Meyer (compiled record only)", ["Born 1780 in Barnwell District, South Carolina; died about 1836; wife Rebecca Jackson: Weak"], [], ["am-jackson-rebecca"]],
+["am-jackson-rebecca", "Rebecca", "Jackson", "F", "", "Mother of Dr. J. M. Meyer (compiled record only)", ["Wife of Michael Meyer of Barnwell District, S.C.: Weak", "Possibly the Rebecca A. Meyer, born about 1787, in Anselm D. Meyer's Boyle County household in 1850: Weak"], [], ["am-meyer-michael"]],
+["am-mcdowell-samuel-capt", "Samuel", "McDowell", "M", "", "Eldest son of Col. Joseph McDowell of Danville; 'Captain Samuel McDowell'", ["Eldest son of Col. Joseph McDowell and Sarah Irvine: Likely", "Married first Maria Ball, granddaughter of the pioneer John Reed; their only child was Mary, wife of Dr. J. M. Meyer: Likely", "Married second Martha Hawkins; children Joseph, Charles, Nicholas, Samuel and William: Likely", "Called 'Captain Samuel McDowell' in his son-in-law's 1902 memoir: Proven"], ["am-mcdowell-joseph", "am-irvine-sarah"], ["am-ball-maria"]],
+["am-ball-maria", "Maria", "Ball", "F", "–before 1855", "Danville-born daughter of Thomas Ball and Mary Reed", ["Daughter of Thomas Ball and Mary Reed of Danville: Likely", "Married Samuel McDowell; one child, Mary Reed McDowell: Likely", "Dead by October 1855: Likely", "Called 'Amanda Ball' by Green (1889); Maria is the name in the deed abstract and the Ball heirs' genealogy (Amanda was a sister): Likely"], ["am-ball-thomas", "am-reed-mary"], ["am-mcdowell-samuel-capt"]],
+["am-mcdowell-joseph", "Joseph", "McDowell", "M", "1768–1856", "Colonel of Danville; Shelby's adjutant-general at the Thames", ["Born 13 Sep 1768, fifth son of Judge Samuel McDowell and Mary McClung: Likely", "Served in Scott's expedition of 1791 and in Wayne's campaign: Likely", "Adjutant-general on Gov. Isaac Shelby's staff in the 1813 Northwest campaign; at the Battle of the Thames: Likely", "Farmer and ruling elder of the Presbyterian church: Likely", "Married his cousin Sarah Irvine: Likely", "Died at Danville 27 Jun 1856, aged 88: Likely", "Brother of Dr. Ephraim McDowell, the surgeon: Likely"], ["am-mcdowell-samuel-judge", "am-mcclung-mary"], ["am-irvine-sarah"]],
+["am-irvine-sarah", "Sarah", "Irvine", "F", "1774–", "Wife of Col. Joseph McDowell", ["Born 21 Nov 1774, daughter of Abram Irvine and Mary Dean: Likely", "Married her cousin Col. Joseph McDowell; her sister Anne married his brother Samuel: Likely"], ["am-irvine-abram", "am-dean-mary"], ["am-mcdowell-joseph"]],
+["am-ball-thomas", "Thomas", "Ball", "M", "1752–1820", "Virginia-born settler of Danville", ["Born 1752 in Culpeper County, Virginia, son of William Ball and Martha Broomfield: Likely", "Married Mary Reed in 1781: Likely", "Died at Danville, Kentucky, 1 Mar 1820: Likely", "His heirs shared in the Philadelphia estate of his first cousin Joseph Ball (d. 1821): Likely"], ["am-ball-william", "am-broomfield-martha"], ["am-reed-mary"]],
+["am-reed-mary", "Mary", "Reed", "F", "", "Daughter of the pioneer John Reed of Reed's Station", ["Daughter of John Reed and Lettice Wilcox: Likely", "Married Thomas Ball in 1781: Likely"], ["am-reed-john", "am-wilcox-lettice"], ["am-ball-thomas"]],
+["am-mcdowell-samuel-judge", "Samuel", "McDowell", "M", "1735–1817", "Presided over Kentucky's statehood conventions; Revolutionary colonel", ["Born 1735 in Pennsylvania, eldest son of Capt. John McDowell and Magdalena Woods: Likely", "Married Mary McClung, 17 Jan 1754: Likely", "Captain of an Augusta County company at Point Pleasant, 1774: Likely", "Burgess for Augusta; delegate to the Virginia conventions of 1775 and 1776: Likely", "Colonel of Augusta militia at Guilford Court House, 1781; accepted DAR patriot (Lineage Book v.15 no. 14872): Likely", "President of the Danville conventions and of the 1792 Kentucky constitutional convention; first U.S. district judge for Kentucky: Likely", "Died at his son Joseph's home near Danville, 25 Sep 1817: Likely"], ["am-mcdowell-john-capt", "am-woods-magdalena"], ["am-mcclung-mary"]],
+["am-mcclung-mary", "Mary", "McClung", "F", "", "Irish-born wife of Judge Samuel McDowell", ["Native of Ireland, of Scottish descent; emigrated with a sister and four brothers: Likely", "Married Samuel McDowell 17 Jan 1754: Likely"], [], ["am-mcdowell-samuel-judge"]],
+["am-irvine-abram", "Abram", "Irvine", "M", "1725–", "Scottish-born settler of Rockbridge County, Virginia", ["Born in Scotland, May 1725; married Mary Dean; settled in Rockbridge County, Virginia: Likely"], [], ["am-dean-mary"]],
+["am-dean-mary", "Mary", "Dean", "F", "1733–", "Irish-born wife of Abram Irvine", ["Born in Ireland 22 Feb 1733: Likely"], [], ["am-irvine-abram"]],
+["am-ball-william", "William", "Ball", "M", "1718–1785", "Culpeper County, Virginia, settler", ["Born 1718; married Martha Broomfield in Culpeper County, Virginia, 1741; died 1785: Likely", "Brother of John Ball, father of the Philadelphia heirless Joseph Ball (d. 1821): Likely"], [], ["am-broomfield-martha"]],
+["am-broomfield-martha", "Martha", "Broomfield", "F", "", "Wife of William Ball of Culpeper", ["Married William Ball in Culpeper County, Virginia, 1741: Likely"], [], ["am-ball-william"]],
+["am-reed-john", "John", "Reed", "M", "1736–1807", "Irish-born pioneer who built Reed's Station, Lincoln County, 1779", ["Emigrated from Ireland to Virginia about the middle of the 18th century: Likely", "Pioneer of Lincoln County, Kentucky; built his fort (Reed's Station) in 1779: Likely", "Gravestone dates 1736–1807: Weak"], [], ["am-wilcox-lettice"]],
+["am-wilcox-lettice", "Lettice", "Wilcox", "F", "–1800", "Wife of John Reed", ["Wife of John Reed of Reed's Station: Likely", "Died 1800 (gravestone transcription): Weak"], [], ["am-reed-john"]],
+["am-mcdowell-john-capt", "John", "McDowell", "M", "", "Settler of Borden's Grant, Virginia; father of Judge Samuel McDowell", ["Son of Ephraim McDowell of Londonderry; settled in Borden's Grant, Virginia: Likely"], [], ["am-woods-magdalena"]],
+["am-woods-magdalena", "Magdalena", "Woods", "F", "", "'Three times married' mother of Judge Samuel McDowell", ["Wife of Capt. John McDowell, later remarried; mother of Judge Samuel McDowell: Likely"], [], ["am-mcdowell-john-capt"]],
+["am-carey-mary-hanson", "Mary Hanson", "Carey", "F", "c.1865–1953", "Indianapolis heiress and philanthropist who called the Milners her son and daughter by adoption", ["Born in Connersville, Indiana, about 1865, daughter of Julius A. Hanson and Belle Morrow Hanson; moved to Indianapolis in 1873: Likely", "Graduated from the Indianapolis Female Seminary: Likely", "Married Samuel Cornell Carey in 1895; widowed March 1917: Likely", "Member of Second Presbyterian Church, Indianapolis, from childhood; Jean S. Milner was her pastor: Proven", "Only woman director of the Belt Railroad and Stock Yards Company, from her father's death (1925) until her own: Likely", "Gave Methodist Hospital $500,000 in July 1929 (Julius A. Hanson Memorial Unit and the Mary Hanson Carey Foundation for Research): Likely", "Gave the Methodist Hospital chapel and lobby (1933), dedicated by a committee headed by her pastor Dr. Jean S. Milner, and the hospital's Beacon of Health, first lit by Bishop Edgar Blake and Dr. Milner on 9 Nov 1933: Proven", "Gave Second Presbyterian's Kilgen organ in 1937 in memory of her husband: Likely", "Lived in an apartment at the Marott Hotel, 2625 North Meridian Street, from at least 1931 to her death: Likely", "Charter member of the Propylaeum and the Woodstock Country Club: Likely", "Died at the Marott Hotel, Indianapolis, 2 Jan 1953, aged 87; funeral at the Milner home, 5145 North Meridian Street; buried in the family mausoleum at Crown Hill: Likely", "Her obituary names as survivors 'a son and daughter by adoption, Dr. and Mrs. Jean S. Milner': Likely", "The Alig family kept her portrait photograph (lent to Methodist Hospital's 2008 history): Proven"], [], ["am-carey-samuel-cornell"]],
+["am-carey-samuel-cornell", "Samuel Cornell", "Carey", "M", "–1917", "Indianapolis wholesale hardware man; husband of Mary Hanson Carey", ["Son of Simeon B. Carey: Weak", "Clerk, then partner, in Layman & Carey Co., wholesale hardware, Indianapolis, 1880s–1890s: Likely", "Sang in the Second Presbyterian choir as a young man: Likely", "Married Mary Hanson in 1895; lived at 1050 North Delaware Street: Likely", "Died March 1917: Likely"], [], ["am-carey-mary-hanson"]],
+["am-alig-maryjean", "Mary Jean", "Milner", "F", "1929–2024", "Indianapolis artist and churchwoman who grew up in the Meridian Street house", ["Born 9 Jun 1929, Indianapolis: Likely", "Daughter of Jean Shepard Milner and Sue Swigert Lyne, named as 'Mary Jean Milner' in her father's Who's Who in Indiana entry (1957): Proven", "Grew up in the 'fairy tale house' at 5145 North Meridian Street: Likely", "Tudor Hall School 1947; Wellesley College 1951: Likely", "Commercial artist for L. S. Ayres & Co., Indianapolis (family-supplied): Likely", "Married Dr. Vincent Boone Alig, 21 Jun 1952; married name Alig: Likely", "Elder of Second Presbyterian Church, Indianapolis: Likely", "Member of The Players, the Dramatic Club, the Contemporary Club, the Indiana Woman's Club and the Propylaeum: Likely", "Past president of the National Society of Colonial Dames in Indiana; member of the DAR, Caroline Scott Harrison Chapter: Likely", "Died 6 Dec 2024, Carmel, Indiana; buried Crown Hill Cemetery: Likely"], ["ml-jean-shepard-1893", "am-lyne-sue"], ["al-vincent-1927"]],
+["al-vincent-1927", "Vincent Boone", "Alig", "M", "1927–2015", "Indianapolis psychiatrist trained at the Menninger Clinic", ["Born 29 Dec 1927, St. Vincent's Hospital, Indianapolis: Likely", "Son of Clarence Schirmer Alig and Marjory Stalnaker, youngest of their seven children: Likely", "Shortridge High School; Indiana University School of Medicine, 1955: Likely", "Captain, US Army Medical Corps, Fort Monmouth: Likely", "Psychiatry residency at the Menninger Clinic; practised as a psychiatrist: Likely", "Married Mary Jean Milner, 21 Jun 1952: Likely", "Died 18 Jul 2015, Harbor Springs, Michigan: Likely"], ["al-clarence-1886", "al-marjory-stalnaker-1895"], ["am-alig-maryjean"]]
+];
+let QH={}, NOTES={}; // Quick history (qh.json) and story footnote markers (story-notes.json), written by build-index.py
+const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses,route])=>{
+ const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,route:route||'',rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
+for(const o of data){for(const p of o.rels.parents){if(byId[p]&&!byId[p].rels.children.includes(o.id))byId[p].rels.children.push(o.id)}
+ for(const s of o.rels.spouses){if(byId[s]&&!byId[s].rels.spouses.includes(o.id))byId[s].rels.spouses.push(o.id)}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nm=id=>byId[id].data["first name"]+' '+byId[id].data["last name"];
+// How each direct ancestor relates to the start person, from the parent links (closest path wins).
+const ROOT='am-alig-maryjean', ROOT2='al-vincent-1927';
+const REL={}; for(const R of [ROOT,ROOT2]){const q=[[R,0]]; const seen={[R]:0};
+ while(q.length){const [id,n]=q.shift(); for(const p of (byId[id]?byId[id].rels.parents:[])) if(byId[p]&&!(p in seen)){seen[p]=n+1; q.push([p,n+1]);}}
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue; const m=byId[id].data.gender==='F';
+  const base=n===1?(m?'mother':'father'):(m?'grandmother':'grandfather');
+  const pre=n<=2?'':n===3?'great-':n===4?'great-great-':(n-2)+(['th','st','nd','rd'][(n-2)%10>3||[11,12,13].includes(n-2)?0:(n-2)%10]||'th')+' great-';
+  if(!REL[id]) REL[id]=nm(R).trim()+"'s "+pre+base; }}
+const relOf=id=>REL[id]||(id===ROOT?'Start here':'');
+const info=document.getElementById('xinfo');
+const wide=()=>matchMedia('(min-width:1100px)').matches;
+function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
+ const ps=o.rels.parents.filter(p=>byId[p]).map(nm).join(' and ');
+ const rel=REL[id];
+ info.innerHTML=`${d.route?`<span class="tag">Route ${esc(d.route)}</span>`:''}<h3>${esc(nm(id))}</h3>`+(rel?`<p class="rel">${esc(rel)}</p>`:'')+
+  `<p class="d">${esc(d.dates||'Dates unknown')}</p>`+
+  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`+
+  `${d.status?`<p>${esc(d.status)}</p>`:''}`+(ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
+  ((QH[id]||[]).length?`<section class="qh" aria-label="Quick history"><h4>Quick history</h4><ul>${QH[id].map(([t,g,n])=>`<li>${esc(t)}${g?` <a class="chip ${esc(g)}" href="${recUrl(id,n)||''}${n?'':'#evidence'}" title="${n?`See record ${n}, the one behind this line`:'See all the records'}">${esc(g)}</a>`:''}</li>`).join('')}</ul></section>`:'');
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
+ jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
+ if(!opts.noHash) setHash();
+ if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
+let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
+const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
+const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
+function head(id,title){const o=byId[id];
+ document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
+ document.getElementById('evtitle').textContent=title;
+ document.getElementById('evdates').textContent=o.data.dates||'';
+ const ap=AP[id]||[]; document.getElementById('evlinks').innerHTML=`<a href="people/${encodeURIComponent(id)}.html">Full page</a>`+(ap.length?` Appears in: `+ap.map(c=>`<a href="stories/${c.slug}.html">${esc(c.title)}</a>`).join(''):'');
+ tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
+ tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
+ tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
+// The full Name Index record; #ev-<n> opens it at record n (the numbers follow the page's oldest-first list).
+function recUrl(id,n){ return 'people/'+encodeURIComponent(id)+'.html'+(n?'#ev-'+n:''); }
+function render(id,m){ if(m==='story'&&ST[id]) renderStory(id); else renderEv(id); evbody.scrollTop=0; setHash(); }
+// A footnote marker at the end of each annotated sentence; it opens the Name Index page at the record behind it.
+function notedPara(id,pi,x){ const ns=(NOTES[id]||[]).filter(m=>m[0]===pi).sort((a,b)=>a[1]-b[1]||a[2]-b[2]); let out='',at=0;
+ for(const [,off,n,rec,g] of ns){ out+=esc(x.slice(at,off))+`<a class="fn${g?' g-'+esc(g):''}" href="${recUrl(id,rec)}" title="Record ${rec}${g?', rated '+esc(g):''}: open it on the full record page"><span class="n">${n}</span>${g?`<span class="g">${esc(g)}</span>`:''}</a>`; at=off; }
+ return out+esc(x.slice(at)); }
+function renderStory(id){const t=ST[id]; mode='story'; head(id,t.title||('The story of '+nm(id)));
+ evbody.innerHTML=`<div class="story">${t.paras.map((x,pi)=>`<p>${notedPara(id,pi,x)}</p>`).join('')}</div>`+
+  `<div class="srcs"><p>Told from the records. Every sentence traces to a source. A small number opens the record behind that sentence on the person's full page.</p>`+
+  (t.sources&&t.sources.length?`<h3>Sources</h3><ol>${t.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'')+
+  `<div class="btnrow"><button class="pbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div></div>`;
+ document.getElementById('st2ev').addEventListener('click',()=>{render(id,'ev'); tabev.focus();});}
+const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
+const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+function dkey(s){s=String(s||'');const y=s.match(/(1[5-9]\d\d|20\d\d)/);if(!y)return[9999,0,0];const m=s.match(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?/i),d=s.match(/\b([0-3]?\d)\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i);return[+y[1],m?MON[m[1].toLowerCase()]:0,d?+d[1]:0];}
+function renderEv(id){mode='ev'; const list=(EV[id]||[]).slice().sort((a,b)=>{const x=dkey(a.date),y=dkey(b.date);return x[0]-y[0]||x[1]-y[1]||x[2]-y[2];});
+ head(id,'Evidence');
+ evbody.innerHTML=(list.length?`<p class="evsub">${list.length} record${list.length>1?'s':''}, oldest first. <span class="chip Proven">Proven</span><span class="chip Likely">Likely</span><span class="chip Tradition">Tradition</span><span class="chip Weak">Weak</span> say how sure we are.</p>`:'')+
+  (list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
+  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
+  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
+  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
+  `<p class="acc">${e.access==='login'?'<span class="lock">Login</span>':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
+  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener" title="Open the saved copy full size"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a>`:'')+
+  `</article>`).join(''):'<p class="evsub">No records are attached to this person yet.</p>');}
+let lastFocus=null;
+function openDrawer(id,m){ if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
+ render(id,m); drawer.inert=false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false');
+ if(wide()){ drawer.setAttribute('aria-modal','false'); document.body.classList.add('drawer-open'); refitSoon(); }
+ else { drawer.setAttribute('aria-modal','true'); scrim.classList.add('open'); page.inert=true; }
+ document.getElementById('evx').focus(); setHash();}
+function closeEv(){ drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); drawer.inert=true; page.inert=false;
+ if(document.body.classList.contains('drawer-open')){ document.body.classList.remove('drawer-open'); refitSoon(); }
+ setHash(); if(lastFocus&&lastFocus.isConnected&&lastFocus.focus) lastFocus.focus(); else focusCard(current);}
+document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
+tabst.addEventListener('click',()=>render(current,'story')); tabev.addEventListener('click',()=>render(current,'ev'));
+document.querySelector('.evtabs').addEventListener('keydown',e=>{ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return; if(tabst.hidden) return;
+ const to=mode==='story'?'ev':'story'; render(current,to); (to==='story'?tabst:tabev).focus(); });
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
+// Links: #p=<id>, or #p=<id>/story, #p=<id>/evidence when the drawer is open.
+let hashLock=false;
+function setHash(){ if(hashLock) return; const h='#p='+current+(drawer.classList.contains('open')?'/'+(mode==='story'?'story':'evidence'):'');
+ if(location.hash!==h){ const samePerson=(location.hash.match(/^#p=([^/]+)/)||[])[1]===current; history[samePerson||!location.hash?'replaceState':'pushState'](null,'',h);} }
+function readHash(){ const m=location.hash.match(/^#p=([^/]+)(?:\/(story|evidence))?$/); return m&&byId[m[1]]?{id:m[1],m:m[2]}:null; }
+function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
+ if(h.id!==current) focus(h.id,{noHash:true});
+ if(h.m) openDrawer(h.id,h.m==='story'?'story':'ev'); else if(drawer.classList.contains('open')) closeEv();
+ hashLock=false; }
+addEventListener('popstate',applyHash);
+let loaded=0;
+const afterLoad=()=>{ if(++loaded<4) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
+ const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
+fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('appears.json').then(r=>r.ok?r.json():{}).then(j=>{AP=j||{}; if(document.getElementById('evdrawer').classList.contains('open')) head(current,document.getElementById('evtitle').textContent);}).catch(()=>{});
+fetch('qh.json').then(r=>r.ok?r.json():{}).then(j=>{QH=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('story-notes.json').then(r=>r.ok?r.json():{}).then(j=>{NOTES=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
+const jump=document.getElementById('xjump');
+let chart=null;
+function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id,opts); }
+[['Meridian Street'],['am-alig-maryjean','Mary Jean Milner'],['al-vincent-1927','Vincent Alig'],['ml-jean-shepard-1893','Rev. Jean Milner'],['am-lyne-sue','Sue Lyne'],['am-carey-mary-hanson','Mrs. Carey'],
+ ['The Aligs'],['al-george-1852','George Alig'],['al-clarence-1886','Clarence Alig'],['al-frank-stalnaker-1859','Frank Stalnaker'],['al-james-boone-hill-1840','James Boone Hill'],
+ ['Kentucky'],['am-todd-thomas','Justice Todd'],['am-mcdowell-samuel-judge','Judge McDowell'],['am-hopkins-samuel','Gen. Hopkins'],['am-meyer-john-m','Dr. Meyer'],
+ ['Georgia and Virginia'],['ml-john-1746','Capt. John Milner'],['cb-howell-1815','Howell Cobb'],['rd-george-1608','Col. George Reade']].forEach(([id,label])=>{
+ if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
+ if(!byId[id]) return;
+ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
+(()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
+ const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ const IDX=data.map(o=>{const d=o.data; const name=norm(nm(o.id));
+  const alt=norm(o.rels.spouses.filter(x=>byId[x]).map(x=>byId[x].data["last name"]).join(' ')); // married surnames
+  return {id:o.id,name,alt,toks:(name+' '+alt).split(/[^a-z0-9]+/).filter(Boolean),rest:norm([d.dates,d.status,(d.rec||[]).join(' ')].join(' '))};});
+ // close spellings: one letter off for words of 4+ letters, two off for 7+
+ const near=(a,b)=>{const k=a.length>=7?2:a.length>=4?1:0; if(!k||Math.abs(a.length-b.length)>k) return false;
+  let prev=[...Array(b.length+1).keys()]; for(let i=1;i<=a.length;i++){const cur=[i]; let lo=i;
+   for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); lo=Math.min(lo,cur[j]);}
+   if(lo>k) return false; prev=cur;} return prev[b.length]<=k;};
+ let hits=[], sel=-1;
+ const close=()=>{res.hidden=true; q.setAttribute('aria-expanded','false'); q.removeAttribute('aria-activedescendant'); sel=-1;};
+ const mark=i=>{sel=i; [...res.children].forEach((li,k)=>li.setAttribute('aria-selected',String(k===i)));
+  if(i>=0){q.setAttribute('aria-activedescendant','xq'+i); res.children[i].scrollIntoView({block:'nearest'});} else q.removeAttribute('aria-activedescendant');};
+ const pick=id=>{ close(); q.value=''; focus(id,{reveal:true}); };
+ function run(){ const words=norm(q.value).split(/[\s,]+/).filter(Boolean); if(!words.length){close(); return;}
+  hits=IDX.map(x=>{ let sc=0; for(const w of words){ if(x.name.includes(w)) sc+=x.toks.some(p=>p.startsWith(w))?3:2; else if(x.alt.includes(w)) sc+=1.5; else if(x.rest.includes(w)) sc+=1; else if(x.name.split(/[^a-z0-9]+/).some(t=>near(w,t))) sc+=1.4; else if(x.alt.split(' ').some(t=>near(w,t))) sc+=1; else return null; } return {id:x.id,sc}; })
+   .filter(Boolean).sort((a,b)=>b.sc-a.sc||nm(a.id).localeCompare(nm(b.id))).slice(0,15);
+  res.innerHTML=hits.length?hits.map((h,i)=>{const d=byId[h.id].data; const sub=[d.dates,REL[h.id]||d.status].filter(Boolean).join(' · ');
+   return `<li id="xq${i}" role="option" aria-selected="false" data-id="${esc(h.id)}"><b>${esc(nm(h.id))}</b>${sub?`<span>${esc(sub)}</span>`:''}</li>`;}).join('')
+   :'<li class="none" role="option" aria-disabled="true">No one on the tree matches that yet.</li>';
+  res.hidden=false; q.setAttribute('aria-expanded','true'); mark(hits.length?0:-1); }
+ q.addEventListener('input',run); q.addEventListener('focus',()=>{ if(q.value.trim()) run(); });
+ q.addEventListener('keydown',e=>{ if(res.hidden&&e.key!=='Escape') { if(e.key==='ArrowDown') run(); else return; }
+  if(e.key==='ArrowDown'){e.preventDefault(); if(hits.length) mark((sel+1)%hits.length);}
+  else if(e.key==='ArrowUp'){e.preventDefault(); if(hits.length) mark((sel-1+hits.length)%hits.length);}
+  else if(e.key==='Enter'){e.preventDefault(); if(sel>=0&&hits[sel]) pick(hits[sel].id);}
+  else if(e.key==='Escape'){ if(!res.hidden){e.preventDefault(); e.stopPropagation(); close();} else q.value=''; } });
+ res.addEventListener('mousedown',e=>e.preventDefault());
+ res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
+ q.addEventListener('blur',()=>setTimeout(close,120));
+})();
+document.querySelectorAll('.linebtn').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
+// Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
+function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
+function wireCards(){ document.querySelectorAll('#FamilyChart .card').forEach(c=>{ if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
+ c.dataset.kb='1'; c.tabIndex=0; c.setAttribute('role','button'); c.setAttribute('aria-label',label(c));
+ c.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const id=c.dataset.id; c.click(); [60,400,1000].forEach(ms=>setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest('#FamilyChart')) focusCard(id); },ms)); } }); }); }
+const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:''):c.textContent.replace(/\s+/g,' ').trim(); };
+let refitSoon=()=>{};
+try{
+ if(!window.f3||!window.d3) throw new Error('libraries not loaded');
+ const small=matchMedia('(max-width:600px)').matches;
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ card.setOnCardClick((e,d)=>{ show(d.data.id,{reveal:true}); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
+ chart.updateMainId(ROOT); chart.updateTree({initial:true}); show(ROOT,{noHash:true});
+ let wt=0; new MutationObserver(()=>{ clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
+ wireCards();
+ refitSoon=()=>setTimeout(()=>chart.updateTree({tree_position:'fit'}),360);
+ // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
+ const canvas=document.querySelector('#FamilyChart #f3Canvas'); const zoom=canvas&&canvas.__zoomObj;
+ if(zoom){
+  let fit=d3.zoomTransform(canvas);
+  const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
+  const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
+  const MINK=small?0.78:0.52; let prog=false;
+  const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
+   const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+  const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
+  let user=false;
+  zoom.filter(e=>{ const ok=(()=>{
+   if(e.type==='dblclick') return false;
+   if(e.type==='wheel') return e.ctrlKey;
+   if(e.type==='touchstart'||e.type==='touchmove') return (e.touches&&e.touches.length>=2)||zoomedIn();
+   if(e.type==='mousedown') return zoomedIn()&&!e.button;
+   return true; })(); if(ok) user=true; return ok; });
+  zoom.scaleExtent([0.05,3]);
+  zoom.on('end.lock',(e)=>{ if(prog){ prog=false; setTouch(); return; } if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
+  const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
+  refit(); window.__refit=refit;
+  addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
+ }
+}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
+}
+</script>
+</body>
+</html>
