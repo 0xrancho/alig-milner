@@ -98,7 +98,7 @@ button{font:inherit}
  <div><p class="kicker"><img src="brand/art/palette.svg" width="78" height="58" alt="">Family paintings</p>
   <h2 id="galh">A daughter paints her mother</h2>
   <p>Mary Jean Milner Alig painted all her life. Her obituary lists paints and pastels, ink and etchings. <span class="chip Likely">Likely</span> The family says she left hundreds of pictures. <span class="chip Tradition">Tradition</span></p>
-  <p>The first to hang here is her portrait of her mother, Sue Lyne Milner, as a young woman in a plumed hat. Beside it is an autumn landscape of Brown County that the Milners commissioned. Brown County was the home of Indiana’s art colony; the painter T. C. Steele settled there in 1907.</p>
+  <p>The first to hang here is her portrait of her mother, Sue Lyne Milner, as a young woman in a plumed hat. Beside it is an autumn landscape of Brown County that the Milners commissioned. Brown County, in the hills south of Indianapolis, is known for its autumn colour and for its painters.</p>
   <p><a href="people/am-alig-maryjean.html">The artist from the fairy tale house →</a></p></div>
  <div class="wall">
   <figure class="hung"><img src="brand/paintings/sue-plumed-hat-painting.jpg" width="600" height="800" alt="Painting of Sue Lyne Milner as a young woman in a wide hat with white plumes, against a soft blue ground, in a carved frame" style="max-width:min(100%,270px)" loading="lazy"><figcaption><b>Sue Lyne Milner</b> painted by her daughter, Mary Jean Milner Alig. Family-supplied. <span class="chip Likely">Likely</span></figcaption></figure>
@@ -547,10 +547,10 @@ try{
   let fit=d3.zoomTransform(canvas);
   const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
   const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
-  const MINK=small?0.78:0.52; let prog=false;
+  const MINK=small?0.78:0.72; let prog=false;   // never smaller than this: the person in focus and the two generations round them stay readable
   const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
    const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
-   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height*(small?.5:.6)-y*MINK).scale(MINK)); };
   const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
   let user=false;
   zoom.filter(e=>{ const ok=(()=>{

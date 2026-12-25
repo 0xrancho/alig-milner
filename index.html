@@ -237,7 +237,7 @@ a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
 </style>
 <footer class="band" style="padding-top:0">
 <p class="lede" style="font-size:14px;color:var(--soft)"><b>How sure we are:</b> <span class="chip Proven">Proven</span> an original record that was read says it; <span class="chip Likely">Likely</span> the records point that way, or a reliable transcription says it; <span class="chip Tradition">Tradition</span> a family story, not yet confirmed; <span class="chip Weak">Weak</span> a compiled tree or an index entry. Open any person's <b>Evidence</b> to see the records. Only people who have died are shown.</p>
-<p class="caption"><span id="nrec"></span>Updated 24 Dec 2026.</p>
+<p class="caption"><span id="nrec"></span>Updated 25 Dec 2026.</p>
 </footer>
 </div>
 <div class="evscrim" id="evscrim"></div>
@@ -535,10 +535,10 @@ try{
   let fit=d3.zoomTransform(canvas);
   const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
   const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
-  const MINK=small?0.78:0.52; let prog=false;
+  const MINK=small?0.78:0.72; let prog=false;   // never smaller than this: the person in focus and the two generations round them stay readable
   const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
    const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
-   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height*(small?.5:.6)-y*MINK).scale(MINK)); };
   const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
   let user=false;
   zoom.filter(e=>{ const ok=(()=>{
