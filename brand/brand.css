@@ -730,3 +730,7 @@ html .xcar .xjump button[aria-pressed=true]{background:var(--green);border-color
 .story a.ann.fn .g{font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-left:3px}
 .story a.ann.fn:hover .n,.story a.ann.fn:focus-visible .n{text-decoration:underline}
 .story a.ann.fn.cur{background:#f0e2bd}
+/* second room of the painters' gallery: Jackie Hill's governors */
+html .galleryin.room2{border-top:1px solid var(--hair);padding-top:30px}
+html .galleryin.room2 .wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:720px){html .galleryin.room2 .wall{grid-template-columns:1fr}}
