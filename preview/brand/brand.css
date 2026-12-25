@@ -1,0 +1,640 @@
+/* Alig-Milner Family Heritage, restyle preview. Written by brand-preview/build.py from the live brand.css and
+   _restyle.css; edit those. Type is served from fonts/ (Cormorant Garamond, EB Garamond, Marcellus; SIL OFL 1.1,
+   licences beside them). Artwork in art/ and arms/ is drawn for the site. paintings/ holds the family's own
+   photographs of three paintings it keeps, shown at their real size. */
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Marcellus'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/marcellus-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Marcellus'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/marcellus-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+html:root{color-scheme:light;
+ --news:#efe9db;--ink:#1b1a18;--sepia:#5f4126;--red:#9c2a1c;--hair:#a69f8f;
+ --head:"Playfair Display","Old Standard TT",Georgia,serif;--read:"Old Standard TT",Georgia,"Times New Roman",serif;--label:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+ /* the shared sheet's names, mapped onto the page */
+ --serif:var(--read);--fell:var(--head);--hand:var(--head);
+ --page:#f6f2e7;--leaf:var(--news);--edge:var(--hair);--margin:var(--red);--blueblack:var(--sepia);
+ --cloth:#26231f;--cloth-2:#1b1a18;--cloth-ink:#f6f2e7;--gilt:#d9c9a3;
+ --paper:var(--news);--desk:#e7e0cf;--card:#f6f2e7;--soft:#56514a;--line:#8a8375;
+ --rule:rgba(27,26,24,.22);--accent:var(--red);--on-accent:#fff8ee;--on-chip:#fff8ee;
+ --male:#3d4a57;--female:var(--red);
+ --proven:#1e4d2f;--likely:#6b4a05;--trad:#55306f;--weak:#4f4f4f}
+
+html body{background:var(--news);color:var(--ink);font-family:var(--read);font-size:17px;line-height:1.55}
+html h1,html h2,html h3{font-family:var(--head);font-weight:700;font-style:italic;letter-spacing:0;color:var(--ink)}
+html a{color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
+html a:hover{text-decoration-thickness:2px}
+html :focus-visible{outline:2px solid var(--sepia);outline-offset:3px}
+html button{font-family:var(--label)}
+
+/* grades: the word itself, ruled under four ways, with a small printer's mark. Solid = Proven, double = Likely,
+   dashed = Tradition, dotted = Weak. The words never change. */
+html .chip{background:none!important;border:0;border-bottom:2px solid currentColor;border-radius:0;padding:0 1px 1px;margin:0 6px 0 2px;
+ font:700 11px/1.35 var(--label);letter-spacing:.1em;text-transform:uppercase;vertical-align:.08em;white-space:nowrap;text-decoration:none}
+html .chip::before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;border:1.5px solid currentColor;margin-right:.4em;vertical-align:.02em}
+html .chip.Proven{color:var(--proven)} html .chip.Proven::before{background:currentColor}
+html .chip.Likely{color:var(--likely);border-bottom:3px double currentColor} html .chip.Likely::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+html .chip.Tradition{color:var(--trad);border-bottom-style:dashed}
+html .chip.Weak{color:var(--weak);border-bottom-style:dotted} html .chip.Weak::before{border-style:dotted}
+.kicker{display:block;margin:0 0 12px;color:var(--red);font:700 12px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase}
+
+/* ---------- home: masthead ---------- */
+html .topbar{background:var(--ink);padding:0 max(4vw,14px)}
+html .sitenav{display:flex;flex-wrap:wrap;gap:0 26px;max-width:1240px;margin:0 auto;font:600 13px/1.3 var(--label);letter-spacing:.1em;text-transform:uppercase}
+html .sitenav a{flex:none;white-space:nowrap;color:#e9e2d2;padding:13px 0 11px;text-decoration:none;border-bottom:2px solid transparent;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
+html .sitenav a:hover{color:#fff;border-bottom-color:rgba(255,255,255,.5)}
+html .sitenav a[aria-current]{color:#fff;border-bottom-color:#fff}
+html header.hero{display:block;max-width:1240px;margin:0 auto;padding:0 max(4vw,14px)}
+html .mast{text-align:center;padding:18px 0 0}
+html .mast .ears{margin:0 0 4px;font:600 11.5px/1.4 var(--label);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+html .mast h1{font:900 clamp(34px,6.4vw,84px)/1 var(--head);font-style:normal;letter-spacing:-.01em;margin:0;text-wrap:balance}
+html .mastrule{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 18px;margin:14px 0 0;padding:7px 2px;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);
+ font:600 11.5px/1.4 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+html .front{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(150px,.5fr) minmax(250px,.86fr);gap:0 28px;padding:22px 0 30px;align-items:start}
+html .front>*+*{border-left:1px solid var(--hair);padding-left:28px}
+html .banner{font:italic 700 clamp(28px,3.5vw,46px)/1.06 var(--head);margin:0 0 8px;text-wrap:balance}
+html .deck{font:italic 400 clamp(17px,1.5vw,20px)/1.35 var(--head);color:var(--sepia);margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--hair)}
+html .hero .lede{max-width:none;margin:0 0 10px;font:400 18px/1.56 var(--read);text-align:justify;hyphens:auto}
+html header .lede:first-of-type::first-letter{font:900 4.1em/.74 var(--head);float:left;margin:7px 8px 0 0;color:var(--ink)}
+html .hero .lede.l2{font-style:italic;color:var(--sepia)}
+html .howsure{margin-top:16px;padding:12px 0 0;border-top:3px double var(--ink)}
+html .howsure h2{font:700 12px/1.4 var(--label);font-style:normal;letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px;color:var(--ink)}
+html .keylist{font:400 15.5px/1.4 var(--read);display:grid;grid-template-columns:1fr 1fr;gap:2px 22px}
+html .keylist li{margin:4px 0}
+html .gravure{margin:0}
+html .gravure img,html figure.cut img{display:block;width:100%;height:auto;filter:sepia(.42) contrast(1.06);border:1px solid var(--ink)}
+html .gravure figcaption,html figure.cut figcaption{font:400 14px/1.4 var(--read);color:var(--soft);margin-top:7px}
+html .gravure figcaption b{display:block;font:700 12px/1.4 var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+/* the street column: Meridian Street running north, set like the directory's street guide */
+html .street .sthead{display:flex;justify-content:space-between;margin:0;padding:0 0 6px;border-bottom:3px double var(--ink);font:700 12px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase}
+html .street ol{list-style:none;margin:0;padding:0;position:relative}
+html .street ol::before{content:"";position:absolute;top:0;bottom:0;left:64px;border-left:3px solid var(--ink)}
+html .street li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 26px;padding:13px 0 12px;border-bottom:1px solid var(--hair);position:relative}
+html .street li::before{content:"";position:absolute;left:59px;top:21px;width:13px;height:13px;border-radius:50%;background:var(--news);border:3px solid var(--ink)}
+html .street li.dt{border-bottom:0} html .street li.dt::before{background:var(--ink)}
+html .street .no{font:900 24px/1.1 var(--head);text-align:right;padding-top:2px}
+html .street li.dt .no{font:700 11px/1.3 var(--label);letter-spacing:.06em;text-transform:uppercase;padding-top:6px}
+html .street .who b{display:block;font:700 15.5px/1.3 var(--read)}
+html .street .who span{display:block;font:400 15px/1.4 var(--read);color:var(--soft)}
+html .street .who .go{display:block;font:italic 700 16px/1.3 var(--head);margin-top:4px;padding:3px 0;text-decoration:none}
+html .street .who .go:hover{text-decoration:underline}
+html .street .who em{display:block;font:400 13.5px/1.5 var(--read);font-style:normal;color:var(--soft);margin-top:3px}
+html .street .stnote,html .artnote{font:italic 400 14px/1.45 var(--read);color:var(--soft);margin:8px 0 0}
+/* before Meridian Street */
+html .before{background:var(--card);border-top:3px double var(--ink);border-bottom:1px solid var(--ink)}
+html .beforein{max-width:1240px;margin:0 auto;padding:20px max(4vw,14px) 22px}
+html .origins{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:0}
+html .origin{display:flex;gap:14px;align-items:flex-start;padding:4px 20px;border-left:1px solid var(--hair);color:var(--ink);text-decoration:none}
+html .origin:first-child{border-left:0;padding-left:0}
+html .origin img{width:64px;height:auto;flex:none}
+html .origin.swiss img{width:118px}
+html .origin i{display:block;font:600 11px/1.4 var(--label);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+html .origin b{display:block;font:italic 700 19px/1.2 var(--head);margin:2px 0 3px}
+html .origin.swiss b{font-size:25px}
+html .origin em{display:block;font:400 15px/1.4 var(--read);font-style:normal;color:var(--soft)}
+html .origin u{display:block;font:italic 400 14px/1.4 var(--read);text-decoration:none;color:var(--sepia);margin-top:5px}
+html .origin:hover b{text-decoration:underline}
+@media (max-width:1020px){
+ html .front{grid-template-columns:minmax(0,1fr) minmax(130px,.36fr)}
+ html .front .street{grid-column:1/-1;border-left:0;padding-left:0;margin-top:22px;padding-top:16px;border-top:3px double var(--ink)}
+ html .street .sthead{border-bottom-width:1px;border-bottom-style:solid}
+ html .origins{grid-template-columns:1fr 1fr;gap:18px 0}
+ html .origin:nth-child(odd){border-left:0;padding-left:0}
+}
+@media (max-width:620px){
+ html .mastrule{justify-content:center;letter-spacing:.1em;font-size:11px}
+ html .mast .ears{letter-spacing:.14em;font-size:11px}
+ html .front{display:block;padding-top:16px}
+ html .front>*+*{border-left:0;padding-left:0}
+ html .hero .lede{text-align:left;hyphens:manual;font-size:17.5px}
+ html .gravure{float:none;margin:18px auto 0;max-width:230px}
+ html .keylist{grid-template-columns:1fr}
+ html .origins{grid-template-columns:1fr}
+ html .origin{border-left:0;padding:10px 0;border-top:1px solid var(--hair)} html .origin:first-child{border-top:0}
+ html .origin.swiss img{width:96px}
+ html .topbar .sitenav{gap:0 16px;font-size:12px;letter-spacing:.06em;flex-wrap:wrap;overflow:visible;white-space:normal}
+ html .topbar .sitenav a{min-height:40px;padding:8px 0 6px}
+}
+
+/* ====== the working parts (tree, person panel, drawer, generated pages), shared in form with the other heritage sites ====== */
+/* ---------- home: the tree ---------- */
+html #explore{padding-top:clamp(26px,3.4vw,44px)!important}
+html #explore>h2{font-size:clamp(30px,3vw,40px);margin-bottom:8px}
+html .caption{color:var(--soft);font-style:italic}
+html .xsearch label{font:700 12.5px/1.3 var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+html .xqbox input{background:var(--page);border:1px solid var(--line);border-bottom:2px solid var(--ink);border-radius:2px;color:var(--ink);font-family:var(--serif)}
+html .xqbox input::placeholder{color:#65553f;font-style:italic}
+html .xqbox input:focus{outline:2px solid var(--blueblack);outline-offset:1px}
+html #xqres{background:var(--page);border:1px solid var(--line);border-radius:2px;box-shadow:0 14px 34px rgba(60,40,20,.25)}
+html #xqres li{border-radius:0}
+html #xqres li[aria-selected=true],html #xqres li:hover{background:#efe4c8}
+html #xqres li b{font:400 19px/1.15 var(--fell);color:var(--ink)}
+html .xjump .jlab{font:italic 400 16px/1 var(--fell);letter-spacing:0;text-transform:none;color:var(--soft)}
+html .xjump button{background:var(--page);border:1px solid #b5a583;border-radius:2px;color:var(--ink);font-size:14.5px}
+html .xjump button:hover{border-color:var(--ink)}
+html .xjump button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--page)}
+html .xchart{background:var(--page);border:1px solid #c9ba98;border-radius:2px;box-shadow:0 2px 0 #e6dcc2;font-family:var(--serif);
+ --background-color:var(--page);--genderless-color:var(--line)}
+html #FamilyChart div.card-inner{background:#fffdf6!important;color:var(--ink)!important;border:1px solid #a99a7c;border-top:4px solid var(--line);border-radius:1px;box-shadow:0 1px 0 #e4d9bf,0 3px 8px rgba(60,40,20,.1)}
+html #FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+html #FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+html #FamilyChart .card-label>div:first-child{font:400 17.5px/1.12 var(--fell);color:var(--ink)}
+html #FamilyChart .card-label>div{font-size:12.5px;line-height:1.25}
+html #FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:12px;font-style:italic}
+html #FamilyChart .card-main div.card-inner{background:var(--ink)!important;color:var(--page)!important;border-color:var(--ink);border-top-color:var(--gilt);box-shadow:0 0 0 2px var(--page),0 0 0 4px var(--ink),0 8px 20px rgba(42,32,24,.35)}
+html #FamilyChart .card-main .card-label>div:first-child{color:#fffaf0}
+html #FamilyChart .card-main .card-label>div:nth-child(3){color:#eadcc2}
+html #FamilyChart div.card-inner.f3-path-to-main{outline:2px solid var(--margin);outline-offset:1px}
+html #FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--blueblack);outline-offset:3px}
+html #FamilyChart path.link{stroke:#8a7a66!important;stroke-width:1.3}
+html #FamilyChart path.link.f3-path-to-main{stroke:var(--margin)!important;stroke-width:3}
+
+/* the person panel */
+html .xinfo{position:relative;background:var(--page);border:1px solid #c9ba98;border-top:5px solid var(--cloth);border-radius:0;padding:20px 20px 20px 34px;font-size:15px;line-height:1.5}
+html .xinfo::before{content:"";position:absolute;top:0;bottom:0;left:16px;border-left:1.5px solid var(--margin);opacity:.45}
+html .xinfo h3{font-size:31px;line-height:1.05;margin-bottom:4px}
+html .xinfo .rel{color:var(--margin);font:700 11px/1.45 var(--serif);letter-spacing:.08em}
+html .xinfo .d{font-weight:700;font-size:15px}
+html .xinfo p{margin:8px 0}
+html .tag{background:transparent;border:1px solid var(--margin);color:var(--margin);border-radius:2px;font:700 11px/1.4 var(--serif);letter-spacing:.12em;text-transform:uppercase}
+html .pbtn{border:1.5px solid var(--ink);border-radius:2px;background:var(--page);color:var(--ink);font:700 14.5px/1.2 var(--serif)}
+html .pbtn:hover{background:var(--ink);color:var(--page)}
+html .btnrow .pbtn:first-child{background:var(--cloth);border-color:var(--cloth);color:#fbf1de}
+html .btnrow .pbtn:first-child:hover{background:var(--cloth-2);border-color:var(--cloth-2)}
+html .xinfo .qh{border-top:0;margin-top:14px;padding-top:0}
+html .xinfo .qh h4{font:700 11.5px/1.3 var(--serif);letter-spacing:.16em;color:var(--margin);margin:0}
+html .xinfo .qh ul{list-style:none;padding:0;margin:6px 0 0}
+html .xinfo .qh li{margin:0;padding:9px 0;border-top:1px solid rgba(39,64,82,.2);line-height:1.5}
+html .xinfo .qh a.chip{position:relative;margin-left:4px}
+html .xinfo .qh a.chip::after{content:"";position:absolute;inset:-13px -10px}
+html .xinfo .qh a.chip:hover,html .xinfo .qh a.chip:focus-visible{text-decoration:none;background:#efe4c8!important}
+
+/* story and evidence drawer */
+html .evdrawer{background:var(--page);border-left:1px solid #c9ba98}
+html .evhead{border-bottom:1px solid var(--edge);background:var(--page);padding-top:16px}
+html .evwho{color:var(--margin);font:700 11px/1.45 var(--serif);letter-spacing:.08em}
+html .evwho b{color:var(--margin)}
+html .evhead h2{font-size:clamp(27px,2.8vw,34px);line-height:1.06}
+html .evdates{font-style:italic}
+html .evx{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+html .evx:hover{background:var(--ink);color:var(--page)}
+html .evtabs button{font:700 13px/1.2 var(--serif);letter-spacing:.12em;text-transform:uppercase}
+html .evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--margin)}
+html .evbody{padding-left:26px;padding-right:26px}
+html .ev{border-bottom:1px solid var(--edge)}
+html .ev h3{font:400 21px/1.18 var(--fell)}
+html .ev .meta,html .evsub{color:var(--soft);font-style:italic}
+html .ev p{font-size:15px}
+html .ev blockquote{background:none;border-left:2px solid var(--blueblack);color:var(--blueblack);font:italic 16.5px/1.5 var(--serif);padding:2px 0 2px 14px}
+html .cite{font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--soft)}
+html .ev .acc{font-weight:400;font-size:13.5px;color:var(--soft)}
+html .lock{font:700 10.5px/1.5 var(--serif);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:1px;padding:1px 5px;margin-right:7px;display:inline-block}
+html .ev img{background:#e9e3d6;border:1px solid #c9ba98;border-radius:0}
+html .story p{font:17.5px/1.72 var(--serif);color:var(--ink)}
+html .evbody .story p:first-child::first-letter{float:left;font:400 3.5em/.8 var(--fell);color:var(--cloth);margin:6px 6px 0 0}
+html .story .fn{color:var(--margin);font-family:var(--serif);font-size:11.5px;padding:14px 4px;margin:-14px 0 -14px 0}
+html .story .fn .g{font-size:9.5px;letter-spacing:.1em}
+html .story .fn.g-Proven .g{color:var(--proven)} html .story .fn.g-Likely .g{color:var(--likely)}
+html .story .fn.g-Weak .g{color:var(--weak)} html .story .fn.g-Tradition .g{color:var(--trad)}
+html .srcs{border-top:1px solid var(--edge)}
+html .srcs h3{font:700 11.5px/1.3 var(--serif);letter-spacing:.14em;color:var(--margin)}
+html .evscrim{background:rgba(30,14,12,.55)}
+html footer.band{border-top:1px solid var(--edge);margin-top:28px;padding-top:22px!important;max-width:none;color:var(--soft);font-style:italic}
+
+/* ---------- generated pages: stories, people, timeline, name index ---------- */
+html body.ar-page{background:var(--desk);border-top:12px solid var(--cloth)}
+html body.ar-page .wrap{position:relative;max-width:940px;margin-top:0;margin-bottom:40px;background:var(--page);
+ padding:18px clamp(20px,5vw,72px) 44px clamp(34px,6.4vw,92px);box-shadow:0 0 0 1px #dccfb0,0 3px 0 #e6dcc2,0 14px 34px rgba(60,40,20,.13)}
+html body.ar-page .wrap::before{content:"";position:absolute;top:0;bottom:0;left:clamp(14px,3.2vw,46px);border-left:1.5px solid var(--margin);opacity:.45}
+html nav.site{gap:4px 26px;border-bottom:1px solid var(--edge);padding-bottom:6px;margin-bottom:clamp(26px,4.4vw,52px);font:400 15.5px/1.3 var(--serif)}
+html nav.site a{color:var(--soft);padding:12px 0 8px;border-bottom:2px solid transparent;margin-bottom:-7px}
+html nav.site a:hover{color:var(--ink);border-bottom-color:var(--edge)}
+html nav.site a[aria-current]{color:var(--ink);border-bottom-color:var(--margin)}
+html body.ar-page h1{font-size:clamp(38px,5.6vw,62px);line-height:1.02;text-wrap:balance;margin-bottom:.25em}
+html body.ar-page h2{font-size:clamp(25px,2.8vw,30px);margin-top:1.6em;padding-top:.55em;border-top:1px solid var(--edge)}
+html body.ar-page h1+p.soft{font:italic 400 clamp(18px,2vw,21px)/1.4 var(--serif);color:var(--blueblack);max-width:48ch}
+html body.ar-page h1+p:not(.soft){font-size:17.5px;line-height:1.65;max-width:62ch}
+html .crumb{color:var(--soft);font:400 12px/1.6 var(--serif);letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
+html .crumb a{color:var(--accent);text-decoration:none;display:inline-block;padding:11px 0}
+html .crumb a:hover{text-decoration:underline}
+html .soft{color:var(--soft)}
+html body.ar-page .tag{color:var(--soft);background:none;border:0;padding:0;margin:0;font:italic 400 13.5px/1.4 var(--serif);letter-spacing:0;text-transform:none;border-radius:0;display:inline}
+html body.ar-page .story{margin-top:26px}
+html body.ar-page .story p{max-width:64ch;font-size:clamp(18px,1.5vw,19.5px);line-height:1.72;margin:0 0 1em}
+html body.ar-page .story p:first-child::first-letter{float:left;font:400 3.9em/.78 var(--fell);color:var(--cloth);margin:7px 8px 0 0}
+html .card{background:#fffdf6;border:1px solid #c9ba98;border-radius:0}
+html li.card>a b{font:400 21px/1.2 var(--fell)}
+html li.card>a{text-decoration:none}
+html ul.plain li{margin:0;padding:9px 0;border-top:1px dotted #b5a583;line-height:1.45}
+html ul.plain li a{font-size:17px;display:inline-block;padding:8px 0}
+html ul.plain li{padding:1px 0}
+html body.ar-page .backrow a{display:inline-block;padding:11px 0}
+html ul.plain li a b{font-weight:700}
+html ol.src li,html .facts li{color:var(--ink)}
+html .tl{border-left:1.5px solid var(--margin)}
+html .tl li{padding:7px 0 9px 20px;line-height:1.5}
+html .tl li::before{background:var(--page);border:1.5px solid var(--margin);width:9px;height:9px;left:-6px;top:15px}
+html .tl .yr{font:400 21px/1 var(--fell);color:var(--ink);font-variant-numeric:tabular-nums;margin-right:6px}
+html .filters button{background:var(--page);border:1px solid #b5a583;border-radius:2px;color:var(--ink);font-family:var(--serif);min-height:40px;padding:6px 13px}
+html .filters button:hover{border-color:var(--ink)}
+html .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--page)}
+html .az{gap:2px 4px}
+html .az a{font:400 23px/1 var(--fell);text-decoration:none;min-width:40px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;border-bottom:1px solid var(--edge)}
+html .az a:hover{background:#efe4c8}
+html footer{border-top-color:var(--edge);color:var(--soft);font-style:italic}
+
+/* ---------- person record without a story (people/<id>.html): one column of facts and records ---------- */
+html body.ar-page .backtree{font-weight:700;letter-spacing:.12em}
+html body.ar-page .rels{max-width:none;line-height:1.75;font-size:15px}
+html .prec.one{max-width:none}
+html .prec .pev{background:none;border:0;padding:0}
+html .prec .pev h2 .n,html .evside-head h2 .n{color:var(--soft);font-style:italic;font-size:.8em}
+html .prec .evsub{color:var(--soft);font-size:14.5px;margin:10px 0 4px;line-height:1.8}
+html .prec .ev{border-bottom:1px solid var(--edge);padding:20px 0;scroll-margin-top:16px}
+html .prec .ev:last-child{border-bottom:0}
+html .prec .ev h3,html .evside .ev h3{font:400 22px/1.18 var(--fell);margin:8px 0 4px}
+html .prec .ev .meta,html .evside .ev .meta{color:var(--soft);font-size:14px;font-style:italic;margin:0 0 8px}
+html .prec .ev p,html .evside .ev p{margin:6px 0;font-size:15px}
+html .prec .ev .acc,html .evside .ev .acc{font-size:13.5px;color:var(--soft)}
+html .prec .cite,html .evside .cite{font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--soft)}
+html .prec .ev .claim,html .evside .ev .claim{font:400 17.5px/1.55 var(--serif);color:var(--ink)}
+html .prec .ev blockquote,html .evside .ev blockquote{margin:10px 0;padding:2px 0 2px 14px;border-left:2px solid var(--blueblack);color:var(--blueblack);font:italic 16.5px/1.5 var(--serif);background:none}
+html .prec .cite,html .evside .cite{overflow-wrap:anywhere}
+html .prec .ev img,html .evside .ev img{display:block;width:100%;height:340px;object-fit:contain;margin-top:12px;background:#e9e3d6;border:1px solid #c9ba98;border-radius:0}
+html .prec .srcs{border-top:1px solid var(--edge);margin-top:26px;padding-top:12px}
+html .prec .srcs ol{margin:0;padding-left:1.4em;font-size:14px;color:var(--soft)}
+html body.ar-page .backrow{margin-top:36px;font-size:12.5px;text-transform:uppercase}
+html .prec .evn,html .evside .evn{margin:0 0 8px;font:700 11px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+html .prec .ev.hit{background:#f3e9cf;box-shadow:-14px 0 0 #f3e9cf,14px 0 0 #f3e9cf,-17px 0 0 var(--margin)}
+html .prec .ev.hit .evn,html .evside .ev.hit .evn{color:var(--margin)}
+html .prec .ev:focus,html .evside .ev:focus{outline:none}
+
+/* ---------- Name Index page with a story: annotated passages open a slide-out Evidence track ---------- */
+:root{--side-w:min(540px,44vw)}
+html body.ar-page .wrap:has(.annstory){transition:margin .32s ease}
+html .annintro{color:var(--soft);font-size:14.5px;font-style:italic;max-width:64ch;margin:18px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+html .annintro .allrec{min-height:44px;padding:8px 16px;font-size:14px;font-style:normal;cursor:pointer}
+html .annstory>h2{margin-top:1.1em;font-style:italic;color:var(--blueblack)}
+/* annotated passages: ruled under in the margin red, with the record's number and its grade */
+html .ann{color:inherit;text-decoration:underline;text-decoration-color:rgba(162,53,42,.5);text-decoration-thickness:1px;text-underline-offset:5px;
+ border-radius:1px;cursor:pointer;transition:background .2s,text-decoration-color .2s}
+html .ann:hover,html .ann:focus-visible{text-decoration-color:var(--margin);text-decoration-thickness:2px;background:#f3e9cf}
+html .ann.cur{background:#f0e2bd;text-decoration-color:var(--margin);text-decoration-thickness:2px}
+html .ann .anref{font:700 11.5px/1 var(--serif);color:var(--margin);margin-left:3px;vertical-align:.6em;white-space:nowrap}
+html .ann .anref .g{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase}
+html .ann.g-Proven .g{color:var(--proven)} html .ann.g-Likely .g{color:var(--likely)}
+html .ann.g-Weak .g{color:var(--weak)} html .ann.g-Tradition .g{color:var(--trad)}
+
+/* the sidebar: the records, bound beside the story */
+html .evside{position:fixed;top:0;right:0;height:100dvh;width:var(--side-w);z-index:60;display:flex;flex-direction:column;
+ background:var(--page);border-left:1px solid #c9ba98;border-top:12px solid var(--cloth);box-shadow:-16px 0 40px rgba(60,40,20,.22);
+ transform:translateX(102%);visibility:hidden;transition:transform .32s ease,visibility 0s .32s}
+html .evside.open{transform:none;visibility:visible;transition:transform .32s ease}
+html .evside-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 24px 12px;border-bottom:1px solid var(--edge)}
+html .evside-who{margin:0;font:700 11.5px/1.3 var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--margin)}
+html body.ar-page .evside-head h2{margin:4px 0 4px;font:400 31px/1.1 var(--fell);color:var(--ink);border:0;padding:0}
+html .evside-head h2:focus{outline:none}
+html .evside-sel{margin:4px 0 0;font-size:14px;color:var(--soft);line-height:1.45}
+html .evside-sel .q{font:italic 400 16px/1.4 var(--serif);color:var(--ink)}
+html .evside .evx,html body.ar-page .evx{flex:none;font-size:24px;line-height:1;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+html .evside .evx:hover{background:var(--ink);color:var(--page)}
+html .evside-body{flex:1;overflow:auto;overflow-anchor:none;overscroll-behavior:contain;padding:0 24px 48px;position:relative;scrollbar-color:#c9ba98 transparent}
+html .evside .ev{border-bottom:1px solid var(--edge);padding:20px 14px;margin:0 -14px;border-left:3px solid transparent;transition:background .3s,border-color .3s}
+html .evside .ev.hit{background:#f3e9cf;border-left-color:var(--margin)}
+html body.ar-page .evscrim{position:fixed;inset:0;z-index:59;background:rgba(30,14,12,.5);opacity:0;transition:opacity .3s}
+html body.ar-page .evscrim.on{opacity:1}
+@media (min-width:1180px){ html body.ar-page.ev-open .wrap{margin-right:calc(var(--side-w) + 24px);margin-left:max(24px,calc(50vw - var(--side-w) - 470px))} }
+@media (max-width:760px){
+ html .evside{top:auto;bottom:0;width:100%;height:86dvh;border-left:0;border-top:6px solid var(--cloth);border-radius:12px 12px 0 0;transform:translateY(102%);box-shadow:0 -16px 40px rgba(30,14,12,.4)}
+ html .evside-head{padding:20px 18px 10px;position:relative}
+ html .evside-head::before{content:"";position:absolute;top:7px;left:50%;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:#c9ba98}
+ html body.ar-page .evside-head h2{font-size:26px}
+ html .evside-body{padding:0 18px 40px}
+ html .evside .ev{padding:16px 12px;margin:0 -12px}
+ html .evside .ev img,html .prec .ev img{height:240px}
+}
+@media (prefers-reduced-motion:reduce){ html .evside,html body.ar-page .evscrim,html body.ar-page .wrap{transition:none} }
+html .morefacts{margin-top:26px;border-top:1px solid var(--edge);padding-top:12px}
+html .morefacts summary{cursor:pointer;font:700 12px/1.3 var(--serif);letter-spacing:.14em;text-transform:uppercase;color:var(--margin);min-height:40px;display:flex;align-items:center}
+html .morefacts .facts{margin-top:6px}
+
+@media (max-width:860px){
+ html header.band{padding-left:10px;padding-right:10px}
+ html .sitenav{padding:0 6px}
+ html .xinfo h3{font-size:28px}
+}
+@media (max-width:600px){
+ html body.ar-page{border-top-width:8px}
+ html body.ar-page .wrap{margin-bottom:0;padding-bottom:32px}
+ html nav.site,html .sitenav{gap:0 18px;font-size:14.5px;flex-wrap:nowrap;white-space:nowrap}
+ html .lede{font-size:16.5px}
+ html .story p{font-size:17px}
+}
+
+/* ---- Phone comfort and continuity (final pass, 2026-12-24): menus fit, tap targets reach 44px, no label under 11px.
+        map.html and 404.html use the inner-page shell (body.ar-page, nav.site). ---- */
+html .fn .g,html .ann .anref .g,html .anref .g{font-size:11px}
+html .lock{font-size:11.5px}
+html nav.site a,html header.hero .sitenav a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
+html .az a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+html .filters button,html .jumps a{min-height:44px}
+html body.ar-page .crumb a{display:inline-block;padding:12px 0}
+html .tl .tag a,html .tl li>a{display:inline-block;padding:8px 0}
+html .jumps{display:flex;flex-wrap:wrap;gap:0 18px;margin:6px 0 18px;font:700 15px/1 var(--serif)}
+html .tl .jumps a,html .jumps a{display:inline-flex;align-items:center;text-decoration:none}
+@media (max-width:640px){
+ html header.hero .sitenav{gap:0 12px;font-size:14px}
+ html nav.site{flex-wrap:wrap;gap:0 14px;font-size:14.5px}
+ html header.hero::before{top:52px}
+}
+@media (max-width:420px){ html header.hero .sitenav{flex-wrap:wrap;white-space:normal;overflow:visible;gap:0 14px;font-size:14px} html header.hero::before{top:96px} }
+
+/* ---------- the Society Page on the inner pages ---------- */
+html body.ar-page{background:var(--news)}
+html nav.site{font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:13px;font-weight:600}
+html body.ar-page h1{font:italic 700 clamp(30px,4.6vw,50px)/1.06 var(--head);text-wrap:balance}
+html body.ar-page h2{font:italic 700 24px/1.2 var(--head)}
+html body.ar-page .crumb{font:600 11.5px/1.5 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+html body.ar-page .story p{font:400 18.5px/1.62 var(--read)}
+html body.ar-page.pg-stories .story>p:first-of-type::first-letter{font:900 3.9em/.76 var(--head);float:left;margin:7px 8px 0 0}
+html .tag{font-family:var(--label)}
+/* places lived: a strip of datelines under a person's name */
+html .dirline{font:700 15px/1.4 var(--read);margin:10px 0 0;padding:7px 0 6px;border-top:3px double var(--ink);border-bottom:1px solid var(--hair)}
+html .dirline small{display:block;font:italic 400 13.5px/1.4 var(--read);color:var(--soft)}
+html ol.places{list-style:none;margin:0 0 20px;padding:10px 0 12px;display:flex;flex-wrap:wrap;gap:8px 0;border-bottom:3px double var(--ink)}
+html ol.places li{flex:1 1 92px;padding:0 12px;border-left:1px solid var(--hair);font:400 15px/1.35 var(--read);margin:0}
+html ol.places li:first-child{border-left:0;padding-left:0}
+html ol.places li b{display:block;font:900 19px/1.1 var(--head)}
+html ol.places li.now{color:var(--red)} html ol.places li.now b{color:var(--red)}
+/* cuts: arms and engravings set into a column, with a caption */
+html figure.cut{margin:6px 0 18px;max-width:100%}
+html figure.cut.arms{float:right;width:min(230px,42%);margin:4px 0 14px 26px;text-align:center}
+html figure.cut.arms img{filter:none;border:0}
+html figure.cut.arms figcaption b{display:block;font:italic 700 17px/1.25 var(--head);color:var(--ink)}
+html figure.cut.wide{clear:both;margin-top:26px}
+html .armsrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:18px 14px;margin:14px 0 6px;padding:0;list-style:none;clear:both}
+html .armsrow li{text-align:center;font:400 14px/1.35 var(--read);color:var(--soft);margin:0}
+html .armsrow img{display:block;width:100%;max-width:120px;height:auto;margin:0 auto 6px}
+html .armsrow b{display:block;font:italic 700 16px/1.2 var(--head);color:var(--ink)}
+/* the descent as the chart draws it, one generation to a line */
+html ol.descent{list-style:none;margin:16px 0 20px;padding:0;border-top:1px solid var(--ink);clear:both}
+html ol.descent li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:8px 2px;border-bottom:1px solid var(--hair);font:400 17px/1.35 var(--read);margin:0}
+html ol.descent li b{font:italic 700 18px/1.25 var(--head)}
+html ol.descent li span.d{color:var(--soft);font-size:15px}
+html ol.descent li.above{color:var(--soft)} html ol.descent li.above b{color:var(--soft);font-weight:400}
+html ol.descent li.stop{display:block;text-align:center;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:7px 0;font:700 12px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+/* records shown on the chart page: clippings, pinned a little off square */
+html .clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px 20px;margin:16px 0 8px;padding:0;list-style:none;clear:both}
+html .clips li{background:var(--card);border:1px dashed var(--line);padding:9px 9px 10px;font:400 14px/1.4 var(--read);color:var(--soft);margin:0;transform:rotate(-.5deg)}
+html .clips li:nth-child(even){transform:rotate(.45deg)}
+html .clips img{display:block;width:100%;height:auto;border:1px solid var(--ink);margin-bottom:7px}
+html .clips b{display:block;font:700 11px/1.4 var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+@media (max-width:620px){
+ html figure.cut.arms{float:none;width:200px;margin:6px auto 16px}
+ html ol.descent li{grid-template-columns:1fr}
+ html body.ar-page .story p{font-size:18px}
+}
+html body.ar-page .wrap::before{content:none}
+
+/* ====================================================================================================================
+   THE RESTYLE (preview): "The Painter's House".
+   The Meridian Street plan is kept. The newspaper dress is taken off. The look now comes from three paintings the
+   family keeps: the oil portrait of Sue Lyne Milner (green velvet, pearls, a gilt frame, mahogany behind her), the
+   painting of her in a plumed hat by her daughter Mary Jean (soft blues and peach), and the Brown County landscape the
+   Milners commissioned (autumn gold and russet under a blue sky). Pages are set like a fine book or an exhibition
+   catalogue of 1900-1950: ivory paper, Garamond, a gilt hairline. Mary Jean Milner Alig was a painter, so grades are
+   paint dabs, rules are brush strokes, and a wall is kept for her pictures.
+   Everything above this line is the live brand's layout; everything below changes only its look.
+   ==================================================================================================================== */
+html:root{
+ --news:#f7f1e3;--ink:#2c2420;--sepia:#5b4636;--red:#96471f;--hair:#d6c9a8;
+ --head:"Cormorant Garamond","EB Garamond",Georgia,serif;--read:"EB Garamond",Georgia,"Times New Roman",serif;--label:"Marcellus","Cormorant Garamond",Georgia,serif;
+ --serif:var(--read);--fell:var(--head);--hand:var(--head);
+ --page:#fcf8ee;--leaf:var(--news);--edge:var(--hair);--margin:var(--red);--blueblack:#3d5a70;
+ --cloth:#3a5232;--cloth-2:#2c4026;--cloth-ink:#fcf8ee;--gilt:#c6a24a;
+ --paper:var(--news);--desk:#efe7d2;--card:#fcf8ee;--soft:#5d5348;--line:#ab9b6e;
+ --rule:rgba(44,36,32,.18);--accent:var(--red);--on-accent:#fff8ee;--on-chip:#fff8ee;
+ --male:#3f7396;--female:#b5604a;--green:#3a5232;--gold:#8f6f1f;--sky:#5e97bd;--peach:#e9c9a8;
+ --proven:#335c2c;--likely:#7a5a10;--trad:#5a3f86;--weak:#55524c}
+
+html body{font-size:18px;line-height:1.6;
+ background:var(--news) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .22 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+html h1,html h2,html h3{font-family:var(--head);font-weight:600;font-style:normal;color:var(--ink)}
+html a{color:var(--red)}
+html :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+html button{font-family:var(--label)}
+
+/* grades as paint dabs: a full dab is Proven, a half dab Likely, a ring of thin wash Tradition, a dotted ring Weak.
+   The rule under each word still differs four ways, so the grade never rests on colour alone. */
+html .chip{border-bottom-width:1px;font:400 11.5px/1.35 var(--label);letter-spacing:.12em;padding:0 1px 1px}
+html .chip::before{width:.95em;height:.8em;border:1.5px solid currentColor;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;transform:rotate(-14deg);margin-right:.42em;vertical-align:-.04em}
+html .chip.Likely{border-bottom:3px double currentColor}
+html .chip.Tradition::before{background:color-mix(in srgb,currentColor 22%,transparent)}
+.kicker{color:var(--gold);font:400 12.5px/1.4 var(--label);letter-spacing:.2em}
+
+/* a painting in its own frame: shown no larger than the photograph the family took of it */
+html .hung{margin:0}
+html .hung img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:1px;box-shadow:0 10px 22px rgba(60,40,20,.28),0 2px 4px rgba(60,40,20,.25)}
+html .hung figcaption{font:400 16px/1.45 var(--read);color:var(--soft);margin-top:14px}
+html .hung figcaption b{display:block;font:400 12px/1.5 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- home ---------- */
+html .topbar{background:var(--green);border-bottom:1px solid var(--gilt);box-shadow:0 2px 0 var(--green),0 3px 0 rgba(198,162,74,.6)}
+html .sitenav{font:400 13px/1.3 var(--label);letter-spacing:.14em}
+html .sitenav a{color:#ebe5d0}
+html .sitenav a[aria-current]{border-bottom-color:var(--gilt)}
+html .mast{padding:30px 0 0}
+html .mast .ears{font:400 12px/1.4 var(--label);letter-spacing:.3em;color:var(--gold)}
+html .mast h1{font:500 clamp(36px,6vw,80px)/1.02 var(--head);letter-spacing:.005em;color:var(--green)}
+html .mast .flourish{display:block;width:min(440px,74%);height:auto;margin:10px auto 0}
+html .mastrule{justify-content:center;gap:2px 34px;margin:8px 0 0;padding:6px 2px 16px;border:0;border-bottom:1px solid var(--hair);font:400 11.5px/1.4 var(--label);letter-spacing:.2em;color:var(--soft)}
+html .front{grid-template-columns:minmax(0,1.16fr) minmax(200px,.7fr) minmax(250px,.86fr);gap:0 34px;padding:32px 0 38px}
+html .front>*+*{border-left:1px solid var(--hair);padding-left:34px}
+html .front>.hung{border-left:0;padding-left:0}
+html .front>.hung img{max-width:min(100%,300px)}
+html .banner{font:italic 600 clamp(31px,3.7vw,50px)/1.04 var(--head);color:var(--ink);padding-bottom:14px;margin-bottom:12px;background:url(art/brush-russet.svg) no-repeat left bottom/190px 8px}
+html .deck{font:italic 500 clamp(19px,1.7vw,23px)/1.3 var(--head);color:var(--green);border-bottom:0;padding-bottom:0}
+html .hero .lede{font:400 19.5px/1.6 var(--read);text-align:left;hyphens:manual}
+html header .lede:first-of-type::first-letter{font:600 4.3em/.72 var(--head);color:var(--red);margin:8px 10px 0 0}
+html .hero .lede.l2{color:var(--sepia)}
+html .howsure{border-top:1px solid var(--hair);padding-top:14px;margin-top:20px}
+html .howsure h2{font:400 12.5px/1.4 var(--label);letter-spacing:.2em;color:var(--gold)}
+html .keylist{font:400 16.5px/1.4 var(--read)}
+/* the street, drawn with a brush: a green line north, a dab of colour at each house */
+html .street .sthead{border-bottom:1px solid var(--line);font:400 12.5px/1.4 var(--label);letter-spacing:.2em;color:var(--green)}
+html .street ol::before{border-left:2px solid var(--green);opacity:.75}
+html .street li::before{left:58px;top:20px;width:15px;height:13px;border:0;background:#c98a2e;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;transform:rotate(-14deg);box-shadow:0 0 0 3px var(--news)}
+html .street li:nth-child(2)::before{background:var(--sky)} html .street li:nth-child(3)::before{background:#4f6b3f} html .street li:nth-child(4)::before{background:var(--female)}
+html .street li.dt::before{background:var(--sepia)}
+html .street .no{font:600 27px/1.05 var(--head);color:var(--green)}
+html .street li.dt .no{font:400 11px/1.3 var(--label);color:var(--soft)}
+html .street .who b{font:600 17px/1.3 var(--read)}
+html .street .who span{font-size:16px}
+html .street .who .go{font:italic 600 19px/1.25 var(--head)}
+html .street .who em{font-size:14.5px}
+html .street .stnote,html .artnote{font-size:15px}
+/* family paintings, and a wall kept for Mary Jean's pictures */
+html .gallery{background:linear-gradient(180deg,#ece6d0,#f3edda 60%,#f6f0e0);border-top:1px solid var(--hair)}
+html .galleryin{max-width:1240px;margin:0 auto;padding:34px max(4vw,14px) 38px;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:24px 52px;align-items:center}
+html .gallery h2{font:italic 600 clamp(28px,3vw,40px)/1.08 var(--head);margin:0 0 10px;padding-bottom:13px;background:url(art/brush-green.svg) no-repeat left bottom/170px 8px}
+html .gallery p{font:400 18.5px/1.58 var(--read);margin:0 0 10px;max-width:52ch}
+html .gallery .kicker img{width:44px;height:auto;vertical-align:-10px;margin-right:10px}
+html .wall{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:26px 34px;align-items:end}
+html .wall .hung figcaption{font-size:15.5px}
+html .wall .kept{grid-column:1/-1}
+html .salon{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+html .salon li{flex:none;margin:0;width:var(--w);aspect-ratio:var(--r);box-sizing:border-box;background:#fbf7ec;border:8px solid #b68d34;border-image:linear-gradient(135deg,#e6ca82,#a57c29 38%,#efdba0 58%,#96701f) 1;
+ box-shadow:inset 0 0 0 1px #7d5f1c,inset 0 0 0 12px #f3ecd9,inset 0 0 0 13px #d6c8a3,inset 0 3px 18px 12px rgba(90,70,40,.08),0 8px 16px rgba(60,40,20,.18)}
+html .kept p{font:italic 400 16.5px/1.45 var(--read);color:var(--soft);margin:10px 0 0;max-width:none}
+/* before Meridian Street */
+html .before{background:var(--page);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+html .beforein{padding-top:26px;padding-bottom:26px}
+html .origin img{width:78px} html .origin.swiss img{width:124px}
+html .origin i{font:400 11.5px/1.4 var(--label);letter-spacing:.16em;color:var(--gold)}
+html .origin b{font:italic 600 22px/1.15 var(--head)} html .origin.swiss b{font-size:28px}
+html .origin em{font-size:16px}
+/* the tree */
+html #explore>h2{font:italic 600 clamp(32px,3.2vw,44px)/1.08 var(--head)}
+html .xsearch label{font:400 12.5px/1.3 var(--label);letter-spacing:.18em}
+html .xqbox input{border-bottom:2px solid var(--green);border-radius:3px}
+html #xqres li[aria-selected=true],html #xqres li:hover{background:#f1e7d2}
+html .xjump .jlab{font:italic 500 18px/1 var(--head)}
+html .xjump button{border-color:#cbbd97;border-radius:999px;font:400 15.5px/1.2 var(--read);padding-left:15px;padding-right:15px}
+html .xjump button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--page)}
+html .xchart{border-color:#d9cba6;border-radius:4px;box-shadow:0 0 0 5px var(--page),0 0 0 6px rgba(198,162,74,.6)}
+html #FamilyChart div.card-inner{border-color:#cbbd97;border-radius:3px;box-shadow:0 3px 8px rgba(60,40,20,.1)}
+html #FamilyChart .card-label>div:first-child{font:600 18.5px/1.1 var(--head)}
+html #FamilyChart .card-main div.card-inner{background:var(--green)!important;border-color:var(--green);border-top-color:var(--gilt);box-shadow:0 0 0 2px var(--page),0 0 0 3px var(--gilt),0 8px 20px rgba(42,52,40,.3)}
+html #FamilyChart path.link{stroke:#a8996f!important}
+html .xinfo{border-color:#d9cba6;border-top:4px solid var(--green);padding-left:22px;border-radius:0 0 4px 4px}
+html .xinfo::before{content:none}
+html .xinfo h3{font:italic 600 33px/1.05 var(--head)}
+html .xinfo .rel,html .xinfo .qh h4,html .evwho,html .srcs h3,html .evtabs button,html .evside-who,html .morefacts summary,html .prec .evn,html .evside .evn{font-family:var(--label);font-weight:400}
+html .pbtn{border:1px solid var(--green);border-radius:999px;color:var(--green);font:400 14px/1.2 var(--label);letter-spacing:.06em}
+html .pbtn:hover{background:var(--green);color:var(--page)}
+html .btnrow .pbtn:first-child{background:var(--green);border-color:var(--green)}
+html .evx,html .evside .evx,html body.ar-page .evx{border:1px solid var(--green);color:var(--green)}
+html .ev h3,html .prec .ev h3,html .evside .ev h3{font:600 23px/1.15 var(--head)}
+html .ev img,html .prec .ev img,html .evside .ev img{background:#f1ead9;border:1px solid #d9cba6;padding:6px;box-sizing:border-box}
+html .cite,html .prec .cite,html .evside .cite{font:italic 400 14.5px/1.5 var(--read)}
+html .story p{font:400 19px/1.68 var(--read)}
+html .evbody .story p:first-child::first-letter{font:600 3.6em/.78 var(--head);color:var(--red)}
+html footer.band,html footer{font-style:italic}
+
+/* ---------- the inner pages: a leaf of the book, inside a gilt hairline ---------- */
+html body.ar-page{background-color:var(--desk);border-top:10px solid var(--green)}
+html body.ar-page .wrap{max-width:960px;padding:18px clamp(20px,6vw,86px) 48px;border-radius:2px;
+ box-shadow:0 0 0 1px #dccfae,0 0 0 7px var(--page),0 0 0 8px rgba(198,162,74,.65),0 18px 40px rgba(60,40,20,.14)}
+html nav.site{font:400 13px/1.3 var(--label);letter-spacing:.14em;border-bottom:1px solid var(--hair)}
+html nav.site a[aria-current]{border-bottom-color:var(--gilt);color:var(--green)}
+html body.ar-page h1{font:500 clamp(36px,5.4vw,60px)/1.02 var(--head);color:var(--green)}
+html body.ar-page h2{font:italic 600 clamp(26px,2.9vw,31px)/1.15 var(--head);border-top:0;padding-top:0;padding-bottom:12px;background:url(art/brush-russet.svg) no-repeat left bottom/130px 7px}
+html .annstory>h2{color:var(--ink)}
+html body.ar-page .evside-head h2{background:none;padding-bottom:0;font:italic 600 31px/1.1 var(--head)}
+html body.ar-page h1+p.soft{font:italic 500 clamp(20px,2.2vw,24px)/1.35 var(--head);color:var(--sepia)}
+html body.ar-page .crumb,html .crumb{font:400 11.5px/1.5 var(--label);letter-spacing:.16em}
+html body.ar-page .backtree{font-weight:400}
+html body.ar-page .story p{font:400 clamp(19px,1.6vw,20.5px)/1.66 var(--read)}
+html body.ar-page .story p:first-child::first-letter,html body.ar-page.pg-stories .story>p:first-of-type::first-letter{font:600 4.1em/.74 var(--head);color:var(--red);margin:8px 10px 0 0}
+html .ann{text-decoration-color:rgba(150,71,31,.45)}
+html .ann:hover,html .ann:focus-visible,html .ann.cur{background:#f6e8d6}
+html .prec .ev.hit{background:#f6ead6;box-shadow:-14px 0 0 #f6ead6,14px 0 0 #f6ead6,-17px 0 0 var(--red)}
+html .evside .ev.hit{background:#f6ead6}
+html .evside{border-top:10px solid var(--green)}
+html .card{border-color:#d9cba6;border-radius:3px}
+html li.card>a b{font:600 23px/1.2 var(--head)}
+html .tl{border-left:2px solid var(--green)}
+html .tl li::before{border:0;background:#c98a2e;width:11px;height:10px;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;left:-7px}
+html .tl .yr{font:600 23px/1 var(--head);color:var(--green)}
+html .filters button{border-radius:999px;border-color:#cbbd97}
+html .filters button[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+html .az a{font:600 25px/1 var(--head)}
+html .dirline{font:600 16.5px/1.4 var(--read);border-top:1px solid var(--line);border-bottom:0;padding-bottom:0}
+html .dirline small{font-size:14.5px}
+html ol.places{border-bottom:1px solid var(--line);padding-bottom:14px}
+html ol.places li{font-size:16px}
+html ol.places li b{font:600 22px/1.1 var(--head);color:var(--green)}
+html figure.cut img{filter:none;border:1px solid #d9cba6;padding:7px;background:#fffdf7;box-sizing:border-box;box-shadow:0 6px 14px rgba(60,40,20,.12)}
+html figure.cut.arms img{border:0;padding:0;background:none;box-shadow:none}
+html figure.cut.arms figcaption b{font:italic 600 19px/1.25 var(--head)}
+html .armsrow b{font:italic 600 18px/1.2 var(--head)}
+html .armsrow li{font-size:15px}
+html ol.descent{border-top:1px solid var(--line)}
+html ol.descent li{font-size:18px}
+html ol.descent li b{font:italic 600 21px/1.2 var(--head)}
+html ol.descent li.stop{border-top:1px solid var(--gilt);border-bottom:1px solid var(--gilt);background:#f6efdc;font:400 12px/1.4 var(--label);letter-spacing:.2em}
+html .clips li{border:1px solid #d9cba6;background:#fffdf7;box-shadow:0 6px 14px rgba(60,40,20,.1);font-size:15px}
+html .clips img{border:0}
+html .clips b{font:400 11.5px/1.4 var(--label);letter-spacing:.14em;color:var(--gold)}
+/* on a person's page: the signature portrait beside the places strip, and pictures after the story */
+html .hung.sig{float:right;width:min(240px,40%);margin:6px 0 18px 34px}
+html .hung.sig figcaption{font-size:15px}
+html .pictures{clear:both;margin:34px 0 0;padding:20px 0 4px;border-top:1px solid var(--hair)}
+html body.ar-page .pictures h2{margin-top:0}
+html .pictures>p{font:400 18px/1.58 var(--read);max-width:64ch;margin:0 0 16px}
+html .pictures .row{display:flex;flex-wrap:wrap;gap:26px 34px;align-items:flex-start}
+html .pictures .hung{flex:0 1 auto}
+html .pictures .hung figcaption{max-width:34ch}
+html .pictures .hung.costume img{max-width:150px;box-shadow:none;border:1px solid #d9cba6;padding:6px;background:#fffdf7;filter:sepia(.3)}
+html .pictures .still{width:150px;height:auto;flex:none}
+
+@media (max-width:1020px){
+ html .front{grid-template-columns:minmax(0,1fr) minmax(170px,.5fr)}
+ html .front .street{border-top:1px solid var(--hair)}
+ html .galleryin{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+ html .mastrule{gap:2px 16px;letter-spacing:.12em}
+ html .front>.hung{max-width:260px;margin:22px auto 0}
+ html .hero .lede{font-size:18.5px}
+ html .wall{grid-template-columns:1fr}
+ html .wall .hung img{max-width:min(100%,300px)}
+ html .salon li{width:calc(var(--w)*.7)}
+ html .hung.sig{float:none;width:220px;margin:14px auto 18px}
+ html body.ar-page .wrap{box-shadow:none;padding-left:20px;padding-right:20px}
+ html body.ar-page .story p{font-size:18.5px}
+}
+html .pictures .hung img{margin:0}
