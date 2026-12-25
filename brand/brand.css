@@ -643,3 +643,50 @@ html .pictures .still{width:150px;height:auto;flex:none}
  html body.ar-page .story p{font-size:18.5px}
 }
 html .pictures .hung img{margin:0}
+
+/* The Meridian Street plate (design/meridian-v2/build.py writes the artwork; this is its lettering and its place on the page) */
+.meridian-plate text{font-family:"EB Garamond",Georgia,serif;fill:#2c2420;paint-order:stroke;stroke:#fdf8ea;stroke-width:3px;stroke-linejoin:round;stroke-opacity:.86}
+.meridian-plate .mp-title{font:400 21px "Marcellus","Cormorant Garamond",Georgia,serif;letter-spacing:.24em;fill:#3a5232}
+.meridian-plate .mp-sub{font:italic 500 15.5px "Cormorant Garamond",Georgia,serif}
+.meridian-plate .mp-fine{font:italic 400 11.6px "EB Garamond",Georgia,serif;fill:#5d5348;stroke-width:2px}
+.meridian-plate .mp-no{font:600 29px "Cormorant Garamond",Georgia,serif;fill:#3a5232}
+.meridian-plate .mp-no2{font:600 16.5px "Cormorant Garamond",Georgia,serif;fill:#3a5232}
+.meridian-plate .mp-name{font:500 13.5px "EB Garamond",Georgia,serif}
+.meridian-plate .mp-note{font:italic 400 12px "EB Garamond",Georgia,serif;fill:#5d5348}
+.meridian-plate .mp-circ{font-style:italic}
+.meridian-plate .mp-num{font:400 8.6px "Marcellus",Georgia,serif;fill:#a47c22;letter-spacing:.08em;stroke-width:1.6px;text-transform:uppercase}
+.meridian-plate .mp-n{font:400 12px "Marcellus",Georgia,serif;fill:#3a5232}
+.meridian-plate .mp-geo{font:400 8.4px "Marcellus",Georgia,serif;letter-spacing:.26em;fill:#5d5348;stroke-width:1.8px}
+.meridian-plate .mp-geo.mp-it{font:italic 400 11px "EB Garamond",Georgia,serif;letter-spacing:.04em}
+.meridian-plate .mp-geo.mp-wat{fill:#2f5f7a}
+.meridian-plate a{cursor:pointer} .meridian-plate a:hover .mp-pin,.meridian-plate a:focus .mp-pin{fill:#c6a24a}
+.meridian-plate a:hover .mp-no,.meridian-plate a:hover .mp-no2,.meridian-plate a:focus .mp-no,.meridian-plate a:focus .mp-no2{fill:#96471f}
+.meridian-plate a:focus{outline:none} .meridian-plate a:focus-visible .mp-pin{stroke:#96471f;stroke-width:2.4px}
+.meridian-plate.mp-phone{display:none}
+.mp-phone .mp-sub{font-size:17px} .mp-phone .mp-no{font-size:31px} .mp-phone .mp-no2{font-size:19px} .mp-phone .mp-name{font-size:17px}
+.mp-phone .mp-num{font-size:16.5px;letter-spacing:.02em;text-transform:none;stroke-width:2.4px} .mp-phone .mp-n{font-size:17px}
+.mp-phone .mp-geo,.mp-phone .mp-geo.mp-it{font:italic 400 17px "EB Garamond",Georgia,serif;letter-spacing:.02em;stroke-width:2.6px}
+@media (max-width:620px){.meridian-plate.mp-desk{display:none}.meridian-plate.mp-phone{display:block}}
+html .front.hasplate{grid-template-columns:minmax(0,1.12fr) minmax(190px,.6fr) minmax(320px,410px);grid-template-areas:"lead hung plate" "key key plate";gap:28px 34px}
+html .front.hasplate>.leadtext{grid-area:lead} html .front.hasplate>.hung{grid-area:hung}
+html .front.hasplate>.plate{grid-area:plate;margin:0;border-left:0;padding-left:0}
+html .front.hasplate>.street{grid-area:key;border-left:0;padding-left:0;border-top:1px solid var(--hair);padding-top:16px;margin-top:0}
+html .plateframe{position:relative;padding:4px;background:linear-gradient(160deg,#b8943a,#e3cc86 30%,#a98630 60%,#d9bf74);box-shadow:0 12px 28px rgba(60,40,10,.26);line-height:0}
+html .plateframe img{display:block;width:100%;height:auto;outline:1px solid #6e5417}
+html .plateframe svg{position:absolute;left:4px;top:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+html .plate figcaption{font:italic 400 15px/1.45 var(--read);color:var(--soft);margin:12px 2px 0}
+html .front.hasplate .street ol{columns:2;column-gap:34px}
+html .front.hasplate .street ol::before{display:none}
+html .front.hasplate .street li{break-inside:avoid;grid-template-columns:62px minmax(0,1fr);gap:0 16px}
+html .front.hasplate .street li::before{display:none}
+html .front.hasplate .street li.dt{border-bottom:1px solid var(--hair)}
+html .front.hasplate .street li.dt .no{text-align:right;line-height:1.35}
+@media (max-width:1020px){
+ html .front.hasplate{grid-template-columns:minmax(0,1fr) minmax(170px,.5fr);grid-template-areas:"lead hung" "plate plate" "key key"}
+ html .front.hasplate>.plate{max-width:520px;margin:0 auto;width:100%}
+}
+@media (max-width:620px){
+ html .front.hasplate>.plate{margin:26px auto 0}
+ html .front.hasplate>.street{margin-top:24px}
+ html .front.hasplate .street ol{columns:1}
+}
