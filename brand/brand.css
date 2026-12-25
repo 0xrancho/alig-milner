@@ -724,3 +724,9 @@ html #FamilyChart path.link{stroke:#6f6243!important;stroke-width:1.5}
 html .xinfo{background:#fffefa;border-color:#b9a878;box-shadow:0 6px 18px rgba(50,35,15,.14)}
 html .xinfo .rel,html .xinfo .qh h4{color:#4f463c}
 html .xcar .xjump button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fffefa}
+
+/* story pages: the sentence marker (number + grade word) at the same weight as the person pages' .anref */
+.story a.ann.fn{font:700 11.5px/1 var(--serif);color:var(--margin);margin-left:3px;vertical-align:.6em;white-space:nowrap;text-decoration:none;padding:2px;border-radius:3px}
+.story a.ann.fn .g{font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-left:3px}
+.story a.ann.fn:hover .n,.story a.ann.fn:focus-visible .n{text-decoration:underline}
+.story a.ann.fn.cur{background:#f0e2bd}
