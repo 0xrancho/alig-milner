@@ -179,6 +179,18 @@
    "image": "evidence/family-chart-1941-photo-6-crop.jpg",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Jean Milner, born 18 Nov 1893, died June 1964, Indiana",
+   "title": "Social Security Death Index",
+   "date": "1964",
+   "repository": "FamilySearch",
+   "citation": "index entry",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Jean&q.surname=Milner&q.deathLikeDate.from=1964&q.deathLikeDate.to=1964",
+   "access": "FamilySearch (free account)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "am-lyne-sue": [
@@ -409,6 +421,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Sue L. Milner, born 8 January 1894",
+   "title": "Social Security Numerical Identification File (NUMIDENT)",
+   "date": "1963",
+   "repository": "FamilySearch",
+   "citation": "index entry; no image",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6K3R-CC84",
+   "access": "FamilySearch (free account)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "ml-jean-shepard-jr-1916": [
@@ -827,6 +851,18 @@
    "image": "",
    "transcript": "text/ia-memorialvolumeof00boyk.txt",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Howell Cobb, Henry Willis Cobb, William Jackson and John A. Cobb of Jefferson County, Georgia, 'as heirs and representatives of Mildred Cobb decd', receive from Willis Lewis, executor of Howell Lewis, negroes and other property worth $1,729, the legacy Howell Lewis's will left to Mildred Cobb's heirs",
+   "title": "Refunding bond, estate of Howell Lewis, Granville County, North Carolina",
+   "date": "10 Feb 1814",
+   "repository": "FamilySearch, Granville County Probate Estate Case Files 1746–1919, folder 'Lewis, Howell, 1814', image 1023",
+   "citation": "Original bond read; the machine transcript misreads the year as 1874",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GJ-HW8J",
+   "access": "FamilySearch (free account)",
+   "image": "evidence/granville-1814-bond-heirs-of-mildred-cobb.jpg",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "rt-sarah-robinson-1792": [
@@ -2137,6 +2173,18 @@
    "image": "",
    "transcript": "Mary Meyer abt 1856 (1860); Mary M Lyne b. 1855 Boyle (1900); b. abt 1856 Ky. (1930)",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Mary Meyer Lyne, born 15 Aug 1855 Danville, Ky.; died 10 Apr 1950, Paris Pike, Lexington, aged 94; widowed; occupation 'at home'; father Dr. John M. Meyer; mother Mary McDowell; informant W. Starling Lyne, son; buried Bellevue Cemetery, Danville, 12 Apr 1950",
+   "title": "Kentucky death certificate no. 50-7046 (Commonwealth of Kentucky, Bureau of Vital Statistics)",
+   "date": "1950",
+   "repository": "FamilySearch, Kentucky Death Certificates 1950, image 2124",
+   "citation": "Kentucky, Deaths, 1911-1967; certificate image read",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N983-5HC",
+   "access": "FamilySearch (free account)",
+   "image": "evidence/ky-death-1950-mary-meyer-lyne.jpg",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "am-meyer-john-m": [
@@ -2443,6 +2491,30 @@
  ],
  "am-alig-maryjean": [
   {
+   "claim": "Born on a Sunday morning to the pastor of Second Presbyterian; married Vincent Boone Alig in 1952, a marriage of 63 years; four children; later churches and ministries; her painting, pastels, ink, etchings and poetry; she told the family's ancestry as stories. Family-supplied: Likely.",
+   "title": "Obituary of Mary Jean Milner Alig, re-read for her story",
+   "date": "2024",
+   "repository": "Indianapolis Star",
+   "citation": "The Indianapolis Star, posted 9 Dec 2024 (obituary psbn1022749); read online 24 Dec 2026. The survivors' names are not repeated on this site.",
+   "url": "https://www.indystar.com/obituaries/psbn1022749",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "The Milners are at 527 North Central Court in the directories of 1928 to 1935 and first appear at 5145 North Meridian in 1936.",
+   "title": "Polk's Indianapolis City Directories, 1928–1936",
+   "date": "1936",
+   "repository": "Internet Archive",
+   "citation": "Polk's Indianapolis City Directory, entries for Milner Jean S, 1928–1936 (full-text hits; see the story of the two houses).",
+   "url": "",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
    "claim": "Born 9 Jun 1929 Indianapolis; died 6 Dec 2024 Carmel; buried Crown Hill; Tudor Hall 1947, Wellesley 1951; elder, Second Presbyterian; club memberships; past president NSCD-Indiana; DAR, Caroline Scott Harrison Chapter",
    "title": "Obituary of Mary Jean Milner Alig",
    "date": "2024",
@@ -2480,6 +2552,30 @@
   }
  ],
  "al-vincent-1927": [
+  {
+   "claim": "School 66 and Shortridge, where he graduated at sixteen; Purdue, the University of Michigan and a Butler master's in psychology; two years at Fort Monmouth; back to Indianapolis in 1961, private practice and teaching at the IU School of Medicine; his six brothers and sisters; his sayings. Family-supplied: Likely.",
+   "title": "Obituary of Dr. Vincent Boone Alig, re-read for his story",
+   "date": "2015",
+   "repository": "Indianapolis Star via Legacy.com",
+   "citation": "The Indianapolis Star, 23 Jul 2015 (Legacy.com obituary id 18558660), with its guest book; read online 24 Dec 2026. The survivors' names are not repeated on this site.",
+   "url": "https://www.legacy.com/us/obituaries/indystar/name/vincent-alig-obituary?id=18558660",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Vincent is named with his brothers Frank and Eldon and his sisters Barbara, Agnes and Martha as a survivor of Lt. Clarence S. Alig Jr., who died 21 September 1946.",
+   "title": "Shortridge Daily Echo, 24 Sep 1946, p. 1",
+   "date": "1946",
+   "repository": "Indianapolis Public Library digital collections",
+   "citation": "Shortridge Daily Echo, 24 Sep 1946, p. 1 (OCR text read; the page image was not reachable).",
+   "url": "",
+   "access": "open, no login",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
   {
    "claim": "Born 29 Dec 1927 St. Vincent's Hospital, Indianapolis; died 18 Jul 2015 Harbor Springs MI; Shortridge HS; IU School of Medicine 1955; Menninger Clinic residency; Captain, US Army Medical Corps, Fort Monmouth; married Mary Jean 21 Jun 1952; son of Clarence Schirmer Alig and Marjory Stalnaker, youngest of seven",
    "title": "Obituary of Dr. Vincent Boone Alig",
