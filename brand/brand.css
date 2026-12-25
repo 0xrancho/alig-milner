@@ -1,52 +1,59 @@
-/* Alig-Milner Family Heritage brand: "The Society Page".
-   The site is set like the women's page of an Indianapolis daily of the 1930s: newsprint, a masthead with ears and a
-   double rule, italic headlines, justified columns with hairline rules, clippings pinned at a slight angle.
-   The home page keeps the Meridian Street plan: a street column of four addresses and the "Before Meridian Street" band.
-   Artwork in arms/ is drawn for this site (make_arms.py). sue-1934-times.jpg and home-stove-1907.jpg are crops of two
-   records in the archive, used as newspaper cuts with their credits. The family's 1941 chart is never used as decoration.
-   Type is served from fonts/ (Playfair Display, Old Standard TT, Libre Franklin; all SIL OFL 1.1, no outside request).
-   Loaded only by this site (family-tree.html, and build-index.py when brand/ exists).
+/* Alig-Milner Family Heritage brand: "The Painter's House" (live from 25 December 2026).
+   The Meridian Street plan, dressed from three paintings the family keeps (see the note at THE RESTYLE below). The first
+   part of this file is the layout the site was built with (the earlier "Society Page" brand, kept whole in
+   ../brand-society/ for reference and no longer used); the restyle follows it and wins.
+   Type is served from fonts/ (Cormorant Garamond, EB Garamond, Marcellus; SIL OFL 1.1, licences beside them).
+   Artwork in art/ (make_art.py) and arms/ (make_arms.py) is drawn for the site. paintings/ holds the family's own
+   photographs of paintings it keeps, re-saved without camera data and shown no larger than they are; the 1934
+   newspaper portrait there is a record, not decoration. The family's 1941 chart is never used as decoration.
    Rules are prefixed `html` so they win over the page's own inline styles without !important. */
-/* Type, served from this site: latin and latin-ext subsets in fonts/, with each licence beside them (fonts/OFL-*.txt). */
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/libre-franklin-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/libre-franklin-normal-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/libre-franklin-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/libre-franklin-normal-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/libre-franklin-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Libre Franklin'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/libre-franklin-normal-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-italic-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-normal-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/old-standard-tt-normal-latin-ext-700.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Old Standard TT'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/old-standard-tt-normal-latin-700.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/playfair-display-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/playfair-display-italic-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 700; font-display: swap; src: url(fonts/playfair-display-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 700; font-display: swap; src: url(fonts/playfair-display-italic-latin-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/playfair-display-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/playfair-display-normal-latin-700.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/playfair-display-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/playfair-display-normal-latin-700.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/eb-garamond-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/eb-garamond-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { font-family: 'Marcellus'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/marcellus-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face { font-family: 'Marcellus'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/marcellus-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 html:root{color-scheme:light;
@@ -436,3 +443,203 @@ html .clips b{display:block;font:700 11px/1.4 var(--label);letter-spacing:.1em;t
  html body.ar-page .story p{font-size:18px}
 }
 html body.ar-page .wrap::before{content:none}
+
+/* ====================================================================================================================
+   THE RESTYLE: "The Painter's House".
+   The Meridian Street plan is kept. The newspaper dress is taken off. The look now comes from three paintings the
+   family keeps: the oil portrait of Sue Lyne Milner (green velvet, pearls, a gilt frame, mahogany behind her), the
+   painting of her in a plumed hat by her daughter Mary Jean (soft blues and peach), and the Brown County landscape the
+   Milners commissioned (autumn gold and russet under a blue sky). Pages are set like a fine book or an exhibition
+   catalogue of 1900-1950: ivory paper, Garamond, a gilt hairline. Mary Jean Milner Alig was a painter, so grades are
+   paint dabs, rules are brush strokes, and a wall is kept for her pictures.
+   Everything above this line is the live brand's layout; everything below changes only its look.
+   ==================================================================================================================== */
+html:root{
+ --news:#f7f1e3;--ink:#2c2420;--sepia:#5b4636;--red:#96471f;--hair:#d6c9a8;
+ --head:"Cormorant Garamond","EB Garamond",Georgia,serif;--read:"EB Garamond",Georgia,"Times New Roman",serif;--label:"Marcellus","Cormorant Garamond",Georgia,serif;
+ --serif:var(--read);--fell:var(--head);--hand:var(--head);
+ --page:#fcf8ee;--leaf:var(--news);--edge:var(--hair);--margin:var(--red);--blueblack:#3d5a70;
+ --cloth:#3a5232;--cloth-2:#2c4026;--cloth-ink:#fcf8ee;--gilt:#c6a24a;
+ --paper:var(--news);--desk:#efe7d2;--card:#fcf8ee;--soft:#5d5348;--line:#ab9b6e;
+ --rule:rgba(44,36,32,.18);--accent:var(--red);--on-accent:#fff8ee;--on-chip:#fff8ee;
+ --male:#3f7396;--female:#b5604a;--green:#3a5232;--gold:#8f6f1f;--sky:#5e97bd;--peach:#e9c9a8;
+ --proven:#335c2c;--likely:#7a5a10;--trad:#5a3f86;--weak:#55524c}
+
+html body{font-size:18px;line-height:1.6;
+ background:var(--news) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .22 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+html h1,html h2,html h3{font-family:var(--head);font-weight:600;font-style:normal;color:var(--ink)}
+html a{color:var(--red)}
+html :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+html button{font-family:var(--label)}
+
+/* grades as paint dabs: a full dab is Proven, a half dab Likely, a ring of thin wash Tradition, a dotted ring Weak.
+   The rule under each word still differs four ways, so the grade never rests on colour alone. */
+html .chip{border-bottom-width:1px;font:400 11.5px/1.35 var(--label);letter-spacing:.12em;padding:0 1px 1px}
+html .chip::before{width:.95em;height:.8em;border:1.5px solid currentColor;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;transform:rotate(-14deg);margin-right:.42em;vertical-align:-.04em}
+html .chip.Likely{border-bottom:3px double currentColor}
+html .chip.Tradition::before{background:color-mix(in srgb,currentColor 22%,transparent)}
+.kicker{color:var(--gold);font:400 12.5px/1.4 var(--label);letter-spacing:.2em}
+
+/* a painting in its own frame: shown no larger than the photograph the family took of it */
+html .hung{margin:0}
+html .hung img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:1px;box-shadow:0 10px 22px rgba(60,40,20,.28),0 2px 4px rgba(60,40,20,.25)}
+html .hung figcaption{font:400 16px/1.45 var(--read);color:var(--soft);margin-top:14px}
+html .hung figcaption b{display:block;font:400 12px/1.5 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- home ---------- */
+html .topbar{background:var(--green);border-bottom:1px solid var(--gilt);box-shadow:0 2px 0 var(--green),0 3px 0 rgba(198,162,74,.6)}
+html .sitenav{font:400 13px/1.3 var(--label);letter-spacing:.14em}
+html .sitenav a{color:#ebe5d0}
+html .sitenav a[aria-current]{border-bottom-color:var(--gilt)}
+html .mast{padding:30px 0 0}
+html .mast .ears{font:400 12px/1.4 var(--label);letter-spacing:.3em;color:var(--gold)}
+html .mast h1{font:500 clamp(36px,6vw,80px)/1.02 var(--head);letter-spacing:.005em;color:var(--green)}
+html .mast .flourish{display:block;width:min(440px,74%);height:auto;margin:10px auto 0}
+html .mastrule{justify-content:center;gap:2px 34px;margin:8px 0 0;padding:6px 2px 16px;border:0;border-bottom:1px solid var(--hair);font:400 11.5px/1.4 var(--label);letter-spacing:.2em;color:var(--soft)}
+html .front{grid-template-columns:minmax(0,1.16fr) minmax(200px,.7fr) minmax(250px,.86fr);gap:0 34px;padding:32px 0 38px}
+html .front>*+*{border-left:1px solid var(--hair);padding-left:34px}
+html .front>.hung{border-left:0;padding-left:0}
+html .front>.hung img{max-width:min(100%,300px)}
+html .banner{font:italic 600 clamp(31px,3.7vw,50px)/1.04 var(--head);color:var(--ink);padding-bottom:14px;margin-bottom:12px;background:url(art/brush-russet.svg) no-repeat left bottom/190px 8px}
+html .deck{font:italic 500 clamp(19px,1.7vw,23px)/1.3 var(--head);color:var(--green);border-bottom:0;padding-bottom:0}
+html .hero .lede{font:400 19.5px/1.6 var(--read);text-align:left;hyphens:manual}
+html header .lede:first-of-type::first-letter{font:600 4.3em/.72 var(--head);color:var(--red);margin:8px 10px 0 0}
+html .hero .lede.l2{color:var(--sepia)}
+html .howsure{border-top:1px solid var(--hair);padding-top:14px;margin-top:20px}
+html .howsure h2{font:400 12.5px/1.4 var(--label);letter-spacing:.2em;color:var(--gold)}
+html .keylist{font:400 16.5px/1.4 var(--read)}
+/* the street, drawn with a brush: a green line north, a dab of colour at each house */
+html .street .sthead{border-bottom:1px solid var(--line);font:400 12.5px/1.4 var(--label);letter-spacing:.2em;color:var(--green)}
+html .street ol::before{border-left:2px solid var(--green);opacity:.75}
+html .street li::before{left:58px;top:20px;width:15px;height:13px;border:0;background:#c98a2e;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;transform:rotate(-14deg);box-shadow:0 0 0 3px var(--news)}
+html .street li:nth-child(2)::before{background:var(--sky)} html .street li:nth-child(3)::before{background:#4f6b3f} html .street li:nth-child(4)::before{background:var(--female)}
+html .street li.dt::before{background:var(--sepia)}
+html .street .no{font:600 27px/1.05 var(--head);color:var(--green)}
+html .street li.dt .no{font:400 11px/1.3 var(--label);color:var(--soft)}
+html .street .who b{font:600 17px/1.3 var(--read)}
+html .street .who span{font-size:16px}
+html .street .who .go{font:italic 600 19px/1.25 var(--head)}
+html .street .who em{font-size:14.5px}
+html .street .stnote,html .artnote{font-size:15px}
+/* family paintings, and a wall kept for Mary Jean's pictures */
+html .gallery{background:linear-gradient(180deg,#ece6d0,#f3edda 60%,#f6f0e0);border-top:1px solid var(--hair)}
+html .galleryin{max-width:1240px;margin:0 auto;padding:34px max(4vw,14px) 38px;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:24px 52px;align-items:center}
+html .gallery h2{font:italic 600 clamp(28px,3vw,40px)/1.08 var(--head);margin:0 0 10px;padding-bottom:13px;background:url(art/brush-green.svg) no-repeat left bottom/170px 8px}
+html .gallery p{font:400 18.5px/1.58 var(--read);margin:0 0 10px;max-width:52ch}
+html .gallery .kicker img{width:44px;height:auto;vertical-align:-10px;margin-right:10px}
+html .wall{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:26px 34px;align-items:end}
+html .wall .hung figcaption{font-size:15.5px}
+html .wall .kept{grid-column:1/-1}
+html .salon{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+html .salon li{flex:none;margin:0;width:var(--w);aspect-ratio:var(--r);box-sizing:border-box;background:#fbf7ec;border:8px solid #b68d34;border-image:linear-gradient(135deg,#e6ca82,#a57c29 38%,#efdba0 58%,#96701f) 1;
+ box-shadow:inset 0 0 0 1px #7d5f1c,inset 0 0 0 12px #f3ecd9,inset 0 0 0 13px #d6c8a3,inset 0 3px 18px 12px rgba(90,70,40,.08),0 8px 16px rgba(60,40,20,.18)}
+html .kept p{font:italic 400 16.5px/1.45 var(--read);color:var(--soft);margin:10px 0 0;max-width:none}
+/* before Meridian Street */
+html .before{background:var(--page);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+html .beforein{padding-top:26px;padding-bottom:26px}
+html .origin img{width:78px} html .origin.swiss img{width:124px}
+html .origin i{font:400 11.5px/1.4 var(--label);letter-spacing:.16em;color:var(--gold)}
+html .origin b{font:italic 600 22px/1.15 var(--head)} html .origin.swiss b{font-size:28px}
+html .origin em{font-size:16px}
+/* the tree */
+html #explore>h2{font:italic 600 clamp(32px,3.2vw,44px)/1.08 var(--head)}
+html .xsearch label{font:400 12.5px/1.3 var(--label);letter-spacing:.18em}
+html .xqbox input{border-bottom:2px solid var(--green);border-radius:3px}
+html #xqres li[aria-selected=true],html #xqres li:hover{background:#f1e7d2}
+html .xjump .jlab{font:italic 500 18px/1 var(--head)}
+html .xjump button{border-color:#cbbd97;border-radius:999px;font:400 15.5px/1.2 var(--read);padding-left:15px;padding-right:15px}
+html .xjump button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--page)}
+html .xchart{border-color:#d9cba6;border-radius:4px;box-shadow:0 0 0 5px var(--page),0 0 0 6px rgba(198,162,74,.6)}
+html #FamilyChart div.card-inner{border-color:#cbbd97;border-radius:3px;box-shadow:0 3px 8px rgba(60,40,20,.1)}
+html #FamilyChart .card-label>div:first-child{font:600 18.5px/1.1 var(--head)}
+html #FamilyChart .card-main div.card-inner{background:var(--green)!important;border-color:var(--green);border-top-color:var(--gilt);box-shadow:0 0 0 2px var(--page),0 0 0 3px var(--gilt),0 8px 20px rgba(42,52,40,.3)}
+html #FamilyChart path.link{stroke:#a8996f!important}
+html .xinfo{border-color:#d9cba6;border-top:4px solid var(--green);padding-left:22px;border-radius:0 0 4px 4px}
+html .xinfo::before{content:none}
+html .xinfo h3{font:italic 600 33px/1.05 var(--head)}
+html .xinfo .rel,html .xinfo .qh h4,html .evwho,html .srcs h3,html .evtabs button,html .evside-who,html .morefacts summary,html .prec .evn,html .evside .evn{font-family:var(--label);font-weight:400}
+html .pbtn{border:1px solid var(--green);border-radius:999px;color:var(--green);font:400 14px/1.2 var(--label);letter-spacing:.06em}
+html .pbtn:hover{background:var(--green);color:var(--page)}
+html .btnrow .pbtn:first-child{background:var(--green);border-color:var(--green)}
+html .evx,html .evside .evx,html body.ar-page .evx{border:1px solid var(--green);color:var(--green)}
+html .ev h3,html .prec .ev h3,html .evside .ev h3{font:600 23px/1.15 var(--head)}
+html .ev img,html .prec .ev img,html .evside .ev img{background:#f1ead9;border:1px solid #d9cba6;padding:6px;box-sizing:border-box}
+html .cite,html .prec .cite,html .evside .cite{font:italic 400 14.5px/1.5 var(--read)}
+html .story p{font:400 19px/1.68 var(--read)}
+html .evbody .story p:first-child::first-letter{font:600 3.6em/.78 var(--head);color:var(--red)}
+html footer.band,html footer{font-style:italic}
+
+/* ---------- the inner pages: a leaf of the book, inside a gilt hairline ---------- */
+html body.ar-page{background-color:var(--desk);border-top:10px solid var(--green)}
+html body.ar-page .wrap{max-width:960px;padding:18px clamp(20px,6vw,86px) 48px;border-radius:2px;
+ box-shadow:0 0 0 1px #dccfae,0 0 0 7px var(--page),0 0 0 8px rgba(198,162,74,.65),0 18px 40px rgba(60,40,20,.14)}
+html nav.site{font:400 13px/1.3 var(--label);letter-spacing:.14em;border-bottom:1px solid var(--hair)}
+html nav.site a[aria-current]{border-bottom-color:var(--gilt);color:var(--green)}
+html body.ar-page h1{font:500 clamp(36px,5.4vw,60px)/1.02 var(--head);color:var(--green)}
+html body.ar-page h2{font:italic 600 clamp(26px,2.9vw,31px)/1.15 var(--head);border-top:0;padding-top:0;padding-bottom:12px;background:url(art/brush-russet.svg) no-repeat left bottom/130px 7px}
+html .annstory>h2{color:var(--ink)}
+html body.ar-page .evside-head h2{background:none;padding-bottom:0;font:italic 600 31px/1.1 var(--head)}
+html body.ar-page h1+p.soft{font:italic 500 clamp(20px,2.2vw,24px)/1.35 var(--head);color:var(--sepia)}
+html body.ar-page .crumb,html .crumb{font:400 11.5px/1.5 var(--label);letter-spacing:.16em}
+html body.ar-page .backtree{font-weight:400}
+html body.ar-page .story p{font:400 clamp(19px,1.6vw,20.5px)/1.66 var(--read)}
+html body.ar-page .story p:first-child::first-letter,html body.ar-page.pg-stories .story>p:first-of-type::first-letter{font:600 4.1em/.74 var(--head);color:var(--red);margin:8px 10px 0 0}
+html .ann{text-decoration-color:rgba(150,71,31,.45)}
+html .ann:hover,html .ann:focus-visible,html .ann.cur{background:#f6e8d6}
+html .prec .ev.hit{background:#f6ead6;box-shadow:-14px 0 0 #f6ead6,14px 0 0 #f6ead6,-17px 0 0 var(--red)}
+html .evside .ev.hit{background:#f6ead6}
+html .evside{border-top:10px solid var(--green)}
+html .card{border-color:#d9cba6;border-radius:3px}
+html li.card>a b{font:600 23px/1.2 var(--head)}
+html .tl{border-left:2px solid var(--green)}
+html .tl li::before{border:0;background:#c98a2e;width:11px;height:10px;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;left:-7px}
+html .tl .yr{font:600 23px/1 var(--head);color:var(--green)}
+html .filters button{border-radius:999px;border-color:#cbbd97}
+html .filters button[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+html .az a{font:600 25px/1 var(--head)}
+html .dirline{font:600 16.5px/1.4 var(--read);border-top:1px solid var(--line);border-bottom:0;padding-bottom:0}
+html .dirline small{font-size:14.5px}
+html ol.places{border-bottom:1px solid var(--line);padding-bottom:14px}
+html ol.places li{font-size:16px}
+html ol.places li b{font:600 22px/1.1 var(--head);color:var(--green)}
+html figure.cut img{filter:none;border:1px solid #d9cba6;padding:7px;background:#fffdf7;box-sizing:border-box;box-shadow:0 6px 14px rgba(60,40,20,.12)}
+html figure.cut.arms img{border:0;padding:0;background:none;box-shadow:none}
+html figure.cut.arms figcaption b{font:italic 600 19px/1.25 var(--head)}
+html .armsrow b{font:italic 600 18px/1.2 var(--head)}
+html .armsrow li{font-size:15px}
+html ol.descent{border-top:1px solid var(--line)}
+html ol.descent li{font-size:18px}
+html ol.descent li b{font:italic 600 21px/1.2 var(--head)}
+html ol.descent li.stop{border-top:1px solid var(--gilt);border-bottom:1px solid var(--gilt);background:#f6efdc;font:400 12px/1.4 var(--label);letter-spacing:.2em}
+html .clips li{border:1px solid #d9cba6;background:#fffdf7;box-shadow:0 6px 14px rgba(60,40,20,.1);font-size:15px}
+html .clips img{border:0}
+html .clips b{font:400 11.5px/1.4 var(--label);letter-spacing:.14em;color:var(--gold)}
+/* on a person's page: the signature portrait beside the places strip, and pictures after the story */
+html .hung.sig{float:right;width:min(240px,40%);margin:6px 0 18px 34px}
+html .hung.sig figcaption{font-size:15px}
+html .pictures{clear:both;margin:34px 0 0;padding:20px 0 4px;border-top:1px solid var(--hair)}
+html body.ar-page .pictures h2{margin-top:0}
+html .pictures>p{font:400 18px/1.58 var(--read);max-width:64ch;margin:0 0 16px}
+html .pictures .row{display:flex;flex-wrap:wrap;gap:26px 34px;align-items:flex-start}
+html .pictures .hung{flex:0 1 auto}
+html .pictures .hung figcaption{max-width:34ch}
+html .pictures .hung.costume img{max-width:150px;box-shadow:none;border:1px solid #d9cba6;padding:6px;background:#fffdf7;filter:sepia(.3)}
+html .pictures .still{width:150px;height:auto;flex:none}
+
+@media (max-width:1020px){
+ html .front{grid-template-columns:minmax(0,1fr) minmax(170px,.5fr)}
+ html .front .street{border-top:1px solid var(--hair)}
+ html .galleryin{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+ html .mastrule{gap:2px 16px;letter-spacing:.12em}
+ html .front>.hung{max-width:260px;margin:22px auto 0}
+ html .hero .lede{font-size:18.5px}
+ html .wall{grid-template-columns:1fr}
+ html .wall .hung img{max-width:min(100%,300px)}
+ html .salon li{width:calc(var(--w)*.7)}
+ html .hung.sig{float:none;width:220px;margin:14px auto 18px}
+ html body.ar-page .wrap{box-shadow:none;padding-left:20px;padding-right:20px}
+ html body.ar-page .story p{font-size:18.5px}
+}
+html .pictures .hung img{margin:0}
